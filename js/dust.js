@@ -2,9 +2,10 @@
    The image is real. The particles only illustrate the wind direction
    (from the northwest, along the valley). They are not model output. */
 {
-  const canvas = document.querySelector('.storm canvas');
+  const canvas = document.querySelector('.sat canvas');
   const button = document.querySelector('.storm button');
   const pen = canvas.getContext('2d');
+  const roadCanvas = document.querySelector('.inset canvas'), road = makeRoad(roadCanvas);
   let grains = [], playing = false, frame = 0, w = 0, h = 0;
 
   // The valley runs from (0.30, 0.17) to (0.80, 0.84) of the image.
@@ -38,16 +39,19 @@
       if (g.life > g.max) birth(g);
     }
     paint();
+    road.step();
     frame = requestAnimationFrame(step);
   }
   const play = on => { playing = on; button.textContent = on ? 'Pause the dust' : 'Play the dust'; cancelAnimationFrame(frame); if (on) step(); };
 
   for (let i = 0; i < 420; i++) { const g = birth({}); g.life = Math.random() * g.max; grains.push(g); }
   button.onclick = () => play(!playing);
-  const watcher = new ResizeObserver(fit);
+  const watcher = new ResizeObserver(() => { fit(); road.fit(); });
   watcher.observe(canvas);
+  watcher.observe(roadCanvas);
   // Play only while the image is on screen, and never by itself if the visitor prefers less motion.
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) road.hold(5);      // a still picture with some dust
+  else {
     let touched = false;
     button.addEventListener('click', () => touched = true);
     const seen = new IntersectionObserver(([e]) => { if (!touched) play(e.isIntersecting); else if (!e.isIntersecting) play(false); }, { threshold: .3 });

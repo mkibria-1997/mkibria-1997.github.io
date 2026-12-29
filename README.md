@@ -13,7 +13,7 @@ A plain HTML, CSS and JavaScript website. Nothing to install and nothing to buil
 | Clickable fields | `js/fields.js` (warming values are at the top) |
 | Planted and fallowed drawing | `js/scene.js` |
 | Drag-to-compare sliders | `js/swipe.js` |
-| Dust animation | `js/dust.js` |
+| Dust animation | `js/dust.js` (map) and `js/road.js` (road picture) |
 
 To see it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 

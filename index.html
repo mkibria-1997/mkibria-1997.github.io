@@ -78,13 +78,14 @@
 </div></section>
 
 <section class="band straw"><div class="wrap dust">
-  <div class="storm"><img src="images/dust-2021-satellite.jpg" width="1324" height="1304" alt="Satellite image of central California on 11 October 2021 with gray dust along the Central Valley"><canvas aria-hidden="true"></canvas><button class="button" type="button">Play the dust</button></div>
+  <div class="storm"><div class="sat"><img src="images/dust-2021-satellite.jpg" width="1324" height="1304" alt="Satellite image of central California on 11 October 2021 with gray dust along the Central Valley"><canvas aria-hidden="true"></canvas><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M56 56h6v6h-6zM56 56L43.5 40M62 56L97.5 40"/></svg><button class="button" type="button">Play the dust</button></div>
+    <figure class="inset"><canvas role="img" aria-label="Animated drawing of a highway seen by a driver. Dust blows across the road until the cars ahead disappear, and then it clears."></canvas><figcaption>On the road, dust hides the cars ahead</figcaption></figure></div>
   <div>
     <h2>Dry, bare fields also become dust</h2>
-    <p class="lead">On 11 October 2021, strong wind lifted dust along the San Joaquin Valley. It covered close to 15,000 km² and people could not see far on the roads.</p>
+    <p class="lead">On 11 October 2021, strong wind lifted dust along the San Joaquin Valley. It covered close to 15,000 km². In model simulations of that day, dust from fallowed cropland cut visibility by up to 1,000 m (<a href="https://doi.org/10.1029/2026GL123563">Yu et al., 2026</a>).</p>
     <p>We found that the Central Valley has about 77% of the fallowed land in California, and that this land is associated with about 88% of the major dust events caused by human activity.</p>
     <div class="depth"><img src="images/dust-2021-optical-depth.png" width="617" height="648" alt="Map of dust optical depth over California, highest over the San Joaquin Valley"><p class="note">How thick the dust was that day, measured as dust optical depth by MODIS. Red is the thickest.</p></div>
-    <p class="note" style="margin-top:18px">Image and map: <a href="https://doi.org/10.1038/s43247-025-02306-0">Adebiyi, Kibria et al. (2025)</a>, Fig. 1, CC BY 4.0, cropped. Satellite image from NASA Worldview. The moving grains only show the wind direction. They are not data.</p>
+    <p class="note" style="margin-top:18px">Image and map: <a href="https://doi.org/10.1038/s43247-025-02306-0">Adebiyi, Kibria et al. (2025)</a>, Fig. 1, CC BY 4.0, cropped. Satellite image from NASA Worldview. The moving grains only show the wind direction, and the road is a drawing.</p>
   </div>
 </div></section>
 
@@ -143,6 +144,7 @@
 <script src="js/fields.js"></script>
 <script src="js/scene.js"></script>
 <script src="js/swipe.js"></script>
+<script src="js/road.js"></script>
 <script src="js/dust.js"></script>
 </body>
 </html>
