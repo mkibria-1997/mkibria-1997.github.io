@@ -1,0 +1,290 @@
+{
+ "week_ending": "2026-12-18",
+ "closed": true,
+ "brief": "Read the wind tunnel study first, since it compares dust from farmland with dust from other land. Many of the other papers this week were about humid heat and about drought and heat happening together.",
+ "papers": [
+  {
+   "title": "Research on the Particle Size Distribution of Dust Emitted From Natural Soil Surfaces by Field Wind Tunnel Experiments",
+   "doi": "10.1029/2026jd047252",
+   "author": "Yixiao et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-16",
+   "topics": [
+    "Fallow & cropland change",
+    "Dust & aerosol"
+   ],
+   "read": "must",
+   "found": "Field wind tunnel tests show that farmland emits a higher share of fine dust than the other land types tested.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Quantifying demographic and atmospheric factors impacting heatwave exposure in the U.S.: a county-level analysis",
+   "doi": "10.1088/1748-9326/aecf9f",
+   "author": "Fei et al.",
+   "journal": "Environmental Research Letters",
+   "published": "2026-12-16",
+   "topics": [
+    "Heat extremes",
+    "Exposure & health"
+   ],
+   "read": "skim",
+   "found": "Projects heatwave exposure by US county, and tests how much the answer depends on the heatwave definition.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event",
+   "doi": "10.1073/pnas.2629360123",
+   "author": "Li et al.",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "published": "2026-12-14",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "skim",
+   "found": "The March 2026 heat wave in western North America was made stronger by an unusual early-season wave pattern.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Do soils dry with warming?",
+   "doi": "10.1175/jcli-d-26-0273.1",
+   "author": "Gallagher et al.",
+   "journal": "Journal of Climate",
+   "published": "2026-12-10",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "skim",
+   "found": "Global mean soil moisture does not fall with warming in climate models, but mid-latitude soils do dry.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Climate Warming and Drying Intensify Asian Dust Hazards: Driving Factors and Deep Learning Projections",
+   "doi": "10.1029/2026gl122113",
+   "author": "Wang et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-12-15",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "figures",
+   "found": "Links more dust events in Mongolia and northern China to warming and drying, and projects further increases this century.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Rising frequency and spatial coverage of concurrent low flows and heatwaves across Europe since 1960",
+   "doi": "10.1038/s43247-026-04193-5",
+   "author": "Dengri et al.",
+   "journal": "Communications Earth & Environment",
+   "published": "2026-12-15",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "figures",
+   "found": "Low river flow and heatwaves now happen together more often in Europe than in 1961 to 1990.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "A multi-decadal climatology of dust-on-snow from wet deposition in the Upper Colorado River Basin",
+   "doi": "10.5194/acp-26-18011-2026",
+   "author": "Yu et al.",
+   "journal": "Atmospheric Chemistry and Physics",
+   "published": "2026-12-17",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "figures",
+   "found": "A 1980 to 2023 record of dust falling on snow in the Upper Colorado River Basin.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Greening at the expense of water: global evidence of vegetation greening-associated soil moisture decline",
+   "doi": "10.1016/j.agrformet.2026.111690",
+   "author": "Xu et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "figures",
+   "found": "Global evidence that greener vegetation comes with drier soil.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Global polarization of diurnal temperature range extremes",
+   "doi": "10.1016/j.wace.2026.100988",
+   "author": "Sun et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2027-03",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "figures",
+   "found": "Extremes in the difference between day and night temperature are moving apart around the world.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Physical limits of dry-air lid regulation on extreme humid heat at marine-desert interfaces",
+   "doi": "10.1126/sciadv.ael0100",
+   "author": "Zheng et al.",
+   "journal": "Science Advances",
+   "published": "2026-12-11",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "abstract",
+   "found": "Desert winds can strengthen a layer of dry air that makes humid heat worse near the Red Sea.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Anthropogenic emissions amplify global soil moisture seasonality",
+   "doi": "10.1038/s41467-026-80370-6",
+   "author": "Wang et al.",
+   "journal": "Nature Communications",
+   "published": "2026-12-18",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "Emissions from human activity make the yearly cycle of soil moisture stronger worldwide.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Rising heat under climate change undermines progress in reducing child mortality",
+   "doi": "10.1038/s41467-026-80562-0",
+   "author": "Zhu et al.",
+   "journal": "Nature Communications",
+   "published": "2026-12-16",
+   "topics": [
+    "Heat extremes",
+    "Exposure & health"
+   ],
+   "read": "abstract",
+   "found": "Rising heat is slowing progress in reducing child deaths.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Drought self-propagation is stronger in drylands but more effectively mitigated by upwind vegetation greening",
+   "doi": "10.1016/j.wace.2026.100989",
+   "author": "Zhang et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "Drought feeds itself more strongly in dry regions, but greener land upwind can weaken this.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Air pollution and crop productivity across monsoon agroecosystems: direct crop injury, aerosol-rainfall interactions, and water-related risks",
+   "doi": "10.1016/j.agrformet.2026.111692",
+   "author": "Maurya et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "How air pollution affects crops in monsoon regions, through direct damage and through rainfall.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Case study on ozone enhancement during a rare long-range dust transport event in tropical Haikou",
+   "doi": "10.1038/s41612-026-01608-0",
+   "author": "Li et al.",
+   "journal": "npj Climate and Atmospheric Science",
+   "published": "2026-12-11",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "Ozone rose during a rare dust event that reached tropical Haikou, China.",
+   "title_only": true,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Turbulent Transport Dissimilarity Modulates the Relationship Between CO2 Flux and Surface Energy Balance Closure",
+   "doi": "10.1029/2026jd047670",
+   "author": "Lan et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-12",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "How turbulence affects energy balance measurements at a subtropical grassland.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Improving Vegetation-Atmosphere Interactions With WRF-CTSM Coupled Model Over the Tibetan Plateau",
+   "doi": "10.1029/2026jd046598",
+   "author": "Deng et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-15",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Modeling (WRF-Chem/E3SM)"
+   ],
+   "read": "methods",
+   "found": "A WRF run with a more detailed land model reduced cold and wet biases over the Tibetan Plateau.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Daily human thermal index dataset for India (HiTIC-India) at 1 km spatial resolution (2003–2020)",
+   "doi": "10.5194/essd-18-9663-2026",
+   "author": "Gouda et al.",
+   "journal": "Earth System Science Data",
+   "published": "2026-12-15",
+   "topics": [
+    "Heat extremes",
+    "Exposure & health"
+   ],
+   "read": "data",
+   "found": "A daily 1 km dataset of 12 heat stress indices for India, 2003 to 2020.",
+   "title_only": false,
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications",
+   "doi": "10.1016/j.rse.2026.115825",
+   "author": "Tang et al.",
+   "journal": "Remote Sensing of Environment",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Mapping & remote sensing"
+   ],
+   "read": "background",
+   "found": "A review of satellite methods and products for net radiation at the surface.",
+   "title_only": true,
+   "added": "2026-12-18"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-18",
+   "topic": "Data centers",
+   "place": "Western United States",
+   "headline": "Power for data centers could strain water in the dry West",
+   "text": "Data centers now cool their servers with less water, but the power plants behind them also need water. The study says this growing demand could be a problem.",
+   "source": "KUER",
+   "url": "https://www.kuer.org/science-environment/2026-12-18/data-centers-growing-electricity-demand-could-strain-western-water-says-study"
+  }
+ ]
+}

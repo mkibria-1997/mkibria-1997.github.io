@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Notes | Md Minhazul Kibria</title>
+<meta name="description" content="New research papers and climate news, collected through the week with a short note on each.">
+<meta property="og:title" content="Field Notes | Md Minhazul Kibria">
+<meta property="og:description" content="New research papers and climate news, collected through the week with a short note on each.">
+<meta property="og:image" content="https://mkibria-1997.github.io/images/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="name" href="index.html">Minhazul Kibria</a>
+  <nav aria-label="Main"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="field-notes.html" aria-current="page">Field Notes</a><a href="cv.html">CV</a><a href="index.html#about">About</a></nav>
+</div></header>
+
+<main id="main">
+<section class="pagehead"><div class="wrap"><h1>Field Notes</h1><p>New papers close to my research, and news about climate, weather, air, and oceans. The list grows every day, and each week ends on Friday with a short summary.</p></div></section>
+
+<section class="band week"><div class="wrap">
+  <div class="pick"><label for="week">Choose a week</label><button id="older" type="button" disabled>Older</button><select id="week"></select><button id="newer" type="button" disabled>Newer</button></div>
+  <div class="brief"><h2 id="week-title">This week</h2><p class="voice" id="brief" aria-live="polite">Loading the notes.</p><p class="note" id="totals"></p></div>
+  <noscript><p>This page needs JavaScript. The same notes are in the <a href="https://github.com/mkibria-1997/mkibria-1997.github.io/tree/main/notes">notes folder on GitHub</a>.</p></noscript>
+</div></section>
+
+<section class="band sky" id="papers"><div class="wrap">
+  <h2>Weekly papers</h2>
+  <p class="lead">Each paper has a suggestion for how much of it to read.</p>
+  <fieldset class="filter"><legend>Show</legend><div class="choices" id="paper-filter"></div></fieldset>
+  <div id="paper-list"></div>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <h2>Climate news</h2>
+  <p class="lead">Heat, cold, storms, sea ice, El Niño, air quality, crops, and data centers, from news organizations and science agencies.</p>
+  <fieldset class="filter"><legend>Show</legend><div class="choices" id="news-filter"></div></fieldset>
+  <ul class="news" id="news-list"></ul>
+</div></section>
+
+<section class="band straw" id="how"><div class="wrap study">
+  <div><h2>How these notes are made</h2><p>An AI assistant searches 22 journals and the news for me, writes the short notes, and suggests how to read each paper. The suggestions come from the abstract, or only from the title when there is no abstract.</p></div>
+  <div><h2>What they are not</h2><p>I have not read every paper here, and a suggestion is not a review of its quality. News numbers can change after the day they are reported, so please open the source before you use one.</p></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>If you work on land, dust, or heat, I would like to hear from you.</h2>
+  <div class="links">
+    <a href="mailto:mkibria@ucmerced.edu">mkibria@ucmerced.edu</a>
+    <a href="https://scholar.google.com/citations?user=mXbiu54AAAAJ">Google Scholar</a>
+    <a href="https://github.com/mkibria-1997">GitHub</a>
+    <a href="https://orcid.org/0009-0006-1057-6355">ORCID</a>
+    <a href="https://www.linkedin.com/in/minhazul-kibria">LinkedIn</a>
+    <a href="https://www.researchgate.net/profile/Minhazul-Kibria-2">ResearchGate</a>
+  </div>
+  <p class="note">Aerosol-Climate Research Lab, University of California, Merced. I made this site from my own research and photos, with help from an AI assistant for the code and the writing.</p>
+</div></footer>
+<script src="js/notes.js"></script>
+<script src="js/visits.js"></script>
+</body>
+</html>

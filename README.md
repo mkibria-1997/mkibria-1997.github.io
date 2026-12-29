@@ -15,6 +15,8 @@ A plain HTML, CSS, and JavaScript website. Nothing to install and nothing to bui
 | Planted and fallowed drawing | `js/scene.js` |
 | Drag-to-compare sliders | `js/swipe.js` |
 | Dust animation | `js/dust.js` (map) and `js/road.js` (road picture) |
+| Field Notes: papers, news, weekly summary | `notes/`, one file for each week, named by its Friday |
+| Field Notes: reading suggestions and their meaning | the top of `js/notes.js` |
 | Visitor counting | `js/visits.js` (write your GoatCounter code there) |
 
 To see it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
@@ -26,6 +28,8 @@ git add .
 git commit -m "Describe what changed"
 git push
 ```
+
+After you edit a file in `notes/`, run `python3 notes/check.py` to find mistakes.
 
 ## Sources
 - Warming values, field images and heat diagram: Kibria, Adebiyi & Abatzoglou, *Fallowed Heat Island*, preprint, https://doi.org/10.31223/X5CX6D

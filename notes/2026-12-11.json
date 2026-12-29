@@ -1,0 +1,318 @@
+{
+ "week_ending": "2026-12-11",
+ "closed": true,
+ "brief": "A week of heat papers, many of them from South Asia. The new Python dust emission model is worth a look for its methods.",
+ "papers": [
+  {
+   "title": "Anthropogenic Aerosols Modulate Pre-Monsoon Extreme Heat in South Asia",
+   "doi": "10.1029/2026gl125548",
+   "author": "Meng et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-12-03",
+   "topics": [
+    "Dust & aerosol",
+    "Heat extremes"
+   ],
+   "read": "skim",
+   "found": "Aerosols from human activity hid about 1.3 K of pre-monsoon warming in the hottest parts of South Asia in 2003 to 2024.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Contrasts in the Amplification of Humid and Dry Heat Between CMIP6 and ERA5: Roles of Oceanic Humidity Modulation and Land–Atmosphere Feedbacks",
+   "doi": "10.1029/2025ef007862",
+   "author": "Nasong et al.",
+   "journal": "Earth's Future",
+   "published": "2026-12-03",
+   "topics": [
+    "Heat extremes",
+    "Land–atmosphere & LST"
+   ],
+   "read": "skim",
+   "found": "Climate models overstate the rise in humidity compared with ERA5, so their humid-heat trends are too strong.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Disentangling Atmospheric Internal Variability and SST Influences on Terrestrial Daytime, Nighttime, and Compound Heatwaves using Large-Ensemble Model Experiments",
+   "doi": "10.1016/j.wace.2026.100987",
+   "author": "Miyaji et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2026-12",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "skim",
+   "found": "Separates natural variability from ocean influence for daytime, nighttime, and day-and-night heatwaves.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Impacts of Mineral Dust Aging on Aerosol Optical Properties and Direct Radiative Effects Over Eastern China",
+   "doi": "10.1029/2026jd048415",
+   "author": "Wang et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-11",
+   "topics": [
+    "Dust & aerosol",
+    "Modeling (WRF-Chem/E3SM)"
+   ],
+   "read": "skim",
+   "found": "Model runs of a 2015 dust storm show that dust scatters and absorbs more light as it ages in polluted air.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Spatiotemporal analysis of climate factors driving dust storm sources in Iraq (2010−2022)",
+   "doi": "10.1016/j.aeolia.2026.101121",
+   "author": "Mutar et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "skim",
+   "found": "Which climate factors drove dust storm sources in Iraq from 2010 to 2022.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+   "doi": "10.1038/s43247-026-04182-8",
+   "author": "Deoras et al.",
+   "journal": "Communications Earth & Environment",
+   "published": "2026-12-08",
+   "topics": [
+    "Dust & aerosol",
+    "Heat extremes"
+   ],
+   "read": "figures",
+   "found": "Greenhouse gases have overtaken aerosols as the main driver of humid heat in India during the monsoon.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Divergent regimes of summer heatwaves over South Asia: drying in the west vs. moistening in the east and asynchronous onset",
+   "doi": "10.1088/1748-9326/aeccfa",
+   "author": "Syed et al.",
+   "journal": "Environmental Research Letters",
+   "published": "2026-12-10",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "figures",
+   "found": "Dry heatwaves are growing in the west of South Asia, while humid heatwaves are growing in the east.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Characterizing Non‑linear Land Surface Temperature Changes and Physical Mechanisms Across the Tibetan Plateau Based on Satellite Observations",
+   "doi": "10.1029/2026jd047210",
+   "author": "Qi et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-05",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "figures",
+   "found": "Land surface temperature does not change in a straight line over about 12% of the Tibetan Plateau.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Multiscale coupling, extremes and climate-mode control of dust in the Tarim Basin from a homogenised MERRA-2 record, 2000–2024",
+   "doi": "10.1016/j.aeolia.2026.101120",
+   "author": "Fabiola et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "figures",
+   "found": "A dust record for the Tarim Basin from 2000 to 2024, with its extremes and climate drivers.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Climate expands cultivation frontiers and socioeconomic factors shape crop redistribution in Northeast China",
+   "doi": "10.1038/s43247-026-04270-9",
+   "author": "Hu et al.",
+   "journal": "Communications Earth & Environment",
+   "published": "2026-12-07",
+   "topics": [
+    "Fallow & cropland change"
+   ],
+   "read": "figures",
+   "found": "Climate is moving the edge of farming in Northeast China, while economics decides which crops go where.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Reduced forest resistance across five compound drought–heatwave events in the Yangtze River Basin",
+   "doi": "10.1016/j.agrformet.2026.111660",
+   "author": "Gu et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-02",
+   "topics": [
+    "Heat extremes",
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "Forest resistance during five drought and heatwave events in the Yangtze River Basin.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Land-atmosphere coupling as an early warning for critical vegetation transition",
+   "doi": "10.1038/s41612-026-01601-7",
+   "author": "Lu et al.",
+   "journal": "npj Climate and Atmospheric Science",
+   "published": "2026-12-06",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "Suggests that land-atmosphere coupling can give an early warning of sudden changes in vegetation.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Rossby Waves, Anticyclones, and Tropical Moisture Deficits Drive Compound Heat and Wildfire-Smoke Events in Southeast Australia",
+   "doi": "10.1029/2026ef008612",
+   "author": "Laura et al.",
+   "journal": "Earth's Future",
+   "published": "2026-12-03",
+   "topics": [
+    "Dust & aerosol",
+    "Heat extremes"
+   ],
+   "read": "abstract",
+   "found": "Days with both heat and wildfire smoke in southeast Australia are tied to large atmospheric waves.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Characterization of the bulk aerosol complex refractive index during a polluted dust event over the Western Himalayas",
+   "doi": "10.5194/acp-26-17605-2026",
+   "author": "Chandel et al.",
+   "journal": "Atmospheric Chemistry and Physics",
+   "published": "2026-12-09",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "Field measurements of how polluted dust absorbs and scatters light over the western Himalaya.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Meteorological covariates can mislead zero-shot PM2.5 nowcasting during Gulf dust extremes: An observation-validated benchmark",
+   "doi": "10.1016/j.atmosenv.2026.122530",
+   "author": "Kim et al.",
+   "journal": "Atmospheric Environment",
+   "published": "2026-12",
+   "topics": [
+    "Dust & aerosol",
+    "Exposure & health"
+   ],
+   "read": "abstract",
+   "found": "Tests forecasts of PM2.5 during Gulf dust extremes and finds that weather inputs can mislead the model.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Wind erosion as a pathway for heavy metal redistribution in arid and semi-arid soils",
+   "doi": "10.1016/j.aeolia.2026.101112",
+   "author": "Sirjani et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol",
+    "Exposure & health"
+   ],
+   "read": "abstract",
+   "found": "How wind erosion moves heavy metals through dry soils.",
+   "title_only": true,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Modification of the Temperature–Preterm Birth Relationship by Expansive Environmental Conditions Among Black Birthing Individuals in North Carolina, 2000–2020",
+   "doi": "10.1029/2025gh001737",
+   "author": "Wooten et al.",
+   "journal": "GeoHealth",
+   "published": "2026-12-09",
+   "topics": [
+    "Heat extremes",
+    "Exposure & health"
+   ],
+   "read": "abstract",
+   "found": "Daily heat stress and preterm birth in North Carolina, 2000 to 2020.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis forcings",
+   "doi": "10.5194/gmd-19-11585-2026",
+   "author": "Baykara",
+   "journal": "Geoscientific Model Development",
+   "published": "2026-12-07",
+   "topics": [
+    "Dust & aerosol",
+    "Modeling (WRF-Chem/E3SM)"
+   ],
+   "read": "methods",
+   "found": "A Python model that runs several dust emission schemes on the same weather data. The choice of scheme causes most of the spread.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Drought Propagation Over Land as a Source of Subseasonal Predictability",
+   "doi": "10.1029/2026gl125778",
+   "author": "Kumar et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-12-10",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "methods",
+   "found": "Follows drought from weather to soil, rivers, and plants across the United States, and tests if it can be predicted.",
+   "title_only": false,
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Multi-source Satellite Data Fusion for Dust Storms Using 4DEnVar and Data-Driven Error Correction",
+   "doi": "10.1016/j.atmosenv.2026.122568",
+   "author": "Wang et al.",
+   "journal": "Atmospheric Environment",
+   "published": "2026-12",
+   "topics": [
+    "Dust & aerosol",
+    "Mapping & remote sensing"
+   ],
+   "read": "methods",
+   "found": "Combines several satellite datasets with data assimilation to track dust storms.",
+   "title_only": true,
+   "added": "2026-12-11"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-09",
+   "topic": "Ocean and ice",
+   "place": "Atlantic Ocean",
+   "headline": "A weaker Atlantic current is unlikely to freeze Europe this century",
+   "text": "A new study finds that warming will outweigh the cooling from a weaker AMOC in most of Europe. It looks only at average temperature, not at extremes, rain, or sea level.",
+   "source": "CNN, on KVIA",
+   "url": "https://kvia.com/cnn-other/2026/12/09/ocean-current-collapse-wont-plunge-parts-of-the-planet-into-a-deep-freeze-new-study-suggests-at-least-not-yet/"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "Ocean and ice",
+   "place": "Arctic and Antarctic",
+   "headline": "Arctic ice grew slowly in November",
+   "text": "The average extent for the month was 8.93 million km². The Barents and Bering Seas had their lowest November ice on record.",
+   "source": "NSIDC",
+   "url": "https://nsidc.org/sea-ice-today/analyses/november-drags-its-feet"
+  }
+ ]
+}

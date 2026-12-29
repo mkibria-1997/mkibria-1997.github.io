@@ -1,0 +1,214 @@
+{
+ "week_ending": "2027-01-01",
+ "closed": false,
+ "brief": "",
+ "papers": [
+  {
+   "title": "The Role of Timescale Dependencies in Soil Moisture–Temperature Interactions in Shaping Extreme Heat",
+   "doi": "10.1029/2025ef007293",
+   "author": "Pan et al.",
+   "journal": "Earth's Future",
+   "published": "2026-12-26",
+   "topics": [
+    "Heat extremes",
+    "Land–atmosphere & LST"
+   ],
+   "read": "skim",
+   "found": "Over Indochina, soil moisture leads temperature at periods longer than 40 days, while temperature leads at 15 to 20 days.",
+   "title_only": false,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Concurrent risks of heat stress and multipollutant exposure",
+   "doi": "10.1073/pnas.2622936123",
+   "author": "Li et al.",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "published": "2026-12-28",
+   "topics": [
+    "Heat extremes",
+    "Exposure & health"
+   ],
+   "read": "skim",
+   "found": "Links high heat stress to more ozone and ultrafine particles, partly from plant emissions that rise with temperature.",
+   "title_only": false,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Optimizing phase-specific anticipatory irrigation timing enhances crop yield under drought by modulating soil moisture memory: A case study of spring maize in Northeast China",
+   "doi": "10.1016/j.agrformet.2026.111693",
+   "author": "Lu et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-03",
+   "topics": [
+    "Fallow & cropland change",
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "Timing irrigation by growth stage raised maize yield under drought in Northeast China.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "AIM-ALPHA v1.0: a partial equilibrium model of global agriculture and land use at basin-level resolution",
+   "doi": "10.5194/gmd-19-12195-2026",
+   "author": "Totake et al.",
+   "journal": "Geoscientific Model Development",
+   "published": "2026-12-22",
+   "topics": [
+    "Fallow & cropland change"
+   ],
+   "read": "abstract",
+   "found": "A global farming and land-use model for 2015 to 2100.",
+   "title_only": false,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events",
+   "doi": "10.1016/j.rse.2026.115836",
+   "author": "Kolluru et al.",
+   "journal": "Remote Sensing of Environment",
+   "published": "2027-03",
+   "topics": [
+    "Mapping & remote sensing"
+   ],
+   "read": "abstract",
+   "found": "Tests how well an AI model for satellite images maps floods around the world.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Characteristics of near-surface atmospheric electric fields during dust events and their relationship with the wind field",
+   "doi": "10.1016/j.aeolia.2026.101129",
+   "author": "Zhang et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "Electric fields near the ground during dust events, and how they follow the wind.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Climate feedbacks from wildland fire in the contiguous United States",
+   "doi": "10.1016/j.agrformet.2026.111685",
+   "author": "Chen et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "How wildland fire in the contiguous United States feeds back on climate.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Satellite-based evapotranspiration over alpine coniferous forests: Unlocking the potential of two-source energy balance modeling in complex landscapes",
+   "doi": "10.1016/j.agrformet.2026.111666",
+   "author": "Bartkowiak et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Mapping & remote sensing"
+   ],
+   "read": "methods",
+   "found": "Uses a two-source energy balance model to estimate evapotranspiration from satellites over mountain forests.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Physics-inspired attention for urban land surface temperature prediction from aerial imagery",
+   "doi": "10.1016/j.rse.2026.115830",
+   "author": "Shaamala et al.",
+   "journal": "Remote Sensing of Environment",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Mapping & remote sensing"
+   ],
+   "read": "methods",
+   "found": "Predicts urban land surface temperature from aerial images with a physics-inspired model.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "The Canadian rapid extreme weather event attribution system for temperature extremes: Methodology and over two years of results",
+   "doi": "10.1016/j.wace.2026.100993",
+   "author": "Malinina et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2027-03",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "methods",
+   "found": "How Canada checks quickly if climate change made a hot or cold extreme more likely, with two years of results.",
+   "title_only": true,
+   "added": "2026-12-28"
+  },
+  {
+   "title": "Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network",
+   "doi": "10.1016/j.rse.2026.115842",
+   "author": "Wang et al.",
+   "journal": "Remote Sensing of Environment",
+   "published": "2027-03",
+   "topics": [
+    "Mapping & remote sensing"
+   ],
+   "read": "data",
+   "found": "A global benchmark dataset for mapping plastic greenhouses.",
+   "title_only": true,
+   "added": "2026-12-28"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-29",
+   "topic": "Storms and floods",
+   "place": "Eastern United States",
+   "headline": "A deadly winter storm cuts power along the East Coast",
+   "text": "At least five people died in New York and Virginia, and more than 570,000 customers lost power. Mountains in Virginia and West Virginia got more than 2 feet of snow.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Storms and floods",
+   "place": "California, United States",
+   "headline": "California prepares for a week of heavy rain and mountain snow",
+   "text": "Forecasters expect the most dangerous flooding around New Year’s Day in Southern California. The Sierra Nevada could get 4 to 6 feet of new snow.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Data centers",
+   "place": "Ekibastuz, Kazakhstan",
+   "headline": "A large data center campus will run mostly on coal",
+   "text": "At full size the campus needs 1 gigawatt of power and more than 221 million gallons of water a year. The water used by the coal plants is not included in that number.",
+   "source": "Circle of Blue",
+   "url": "https://www.circleofblue.org/newsletter/the-stream-december-29-2026-kazakhstans-massive-data-center-valley-project-deepens-reliance-on-water-intensive-coal-plants/"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Air quality and dust",
+   "place": "Kathmandu, Nepal",
+   "headline": "Air in the Kathmandu Valley reaches very unhealthy levels",
+   "text": "PM2.5 reached 241 µg/m³ at one station. The weather office said clouds and weak sunshine kept the pollution from spreading out.",
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/valley/2026/12/27/kathmandu-s-air-turns-toxic-as-winter-pollution-crisis-deepens"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Air quality and dust",
+   "place": "Delhi, India",
+   "headline": "Delhi wakes up to thick smog",
+   "text": "The air quality index was 312 on Sunday morning, which is “very poor” on India’s scale. 35 of 53 stations were above 300.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/india-news/india-news-delhi-aqi-today-312-very-poor-air-quality-smog-ncr-pollution-126122700065_1.html"
+  }
+ ]
+}

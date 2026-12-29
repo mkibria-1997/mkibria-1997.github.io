@@ -1,0 +1,221 @@
+{
+ "week_ending": "2026-12-04",
+ "closed": true,
+ "brief": "The main paper this week is about the October 2021 dust storm in California and the part that fallowed cropland played in it. The WMO also said that the record El Niño will last until at least March 2027.",
+ "papers": [
+  {
+   "title": "Agricultural Fallowing Drives Extreme Anthropogenic Dust and Visibility Degradation During the October 2021 Dust Event in California’s Central Valley",
+   "doi": "10.1029/2026gl123563",
+   "author": "Yu et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-11-24",
+   "topics": [
+    "Fallow & cropland change",
+    "Dust & aerosol"
+   ],
+   "read": "must",
+   "found": "Model runs of the 11 October 2021 dust event matched observations only when fallowed cropland was a dust source. I am a co-author of this paper.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Apparent Land‐Atmosphere Coupling Depends More on Soil Moisture Depth Than on Timescale",
+   "doi": "10.1029/2026gl126735",
+   "author": "Rigden et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-11-28",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "skim",
+   "found": "At 127 US sites, the link between soil moisture and air dryness changed more with soil depth than with timescale.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Antecedent Soil Moisture and Surface Energy Partitioning during Compound Drought and Heatwave Events over the Yangtze River Basin",
+   "doi": "10.1016/j.agrformet.2026.111647",
+   "author": "Zhuo et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-02",
+   "topics": [
+    "Heat extremes",
+    "Land–atmosphere & LST"
+   ],
+   "read": "skim",
+   "found": "How soil moisture before the event controls the surface energy split during drought and heatwaves in the Yangtze Basin.",
+   "title_only": true,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "New processes to counteract sedimentation of coarse dust particles are required for climate models to agree with aircraft observations",
+   "doi": "10.5194/acp-26-16779-2026",
+   "author": "Ratcliffe et al.",
+   "journal": "Atmospheric Chemistry and Physics",
+   "published": "2026-11-24",
+   "topics": [
+    "Dust & aerosol",
+    "Modeling (WRF-Chem/E3SM)"
+   ],
+   "read": "skim",
+   "found": "Coarse Saharan dust in HadGEM3 matched aircraft data only when its settling speed was cut by 50 to 95%.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "The key role of surface albedo in driving clear-sky dust shortwave radiative effects",
+   "doi": "10.1038/s41612-026-01624-0",
+   "author": "Song et al.",
+   "journal": "npj Climate and Atmospheric Science",
+   "published": "2026-12-03",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "figures",
+   "found": "Surface albedo explains 40 to 74% of the spatial variation in how strongly dust reflects or traps sunlight over North Africa and the Middle East.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Global assessment of solar encroachment on cropland and food production",
+   "doi": "10.1038/s43247-026-04221-4",
+   "author": "Yang et al.",
+   "journal": "Communications Earth & Environment",
+   "published": "2026-11-27",
+   "topics": [
+    "Fallow & cropland change"
+   ],
+   "read": "figures",
+   "found": "About a quarter of non-residential solar in 2018 was on farmland.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Global thermal stress thresholds of vegetation anomaly under soil moisture droughts",
+   "doi": "10.1016/j.agrformet.2026.111637",
+   "author": "Ma et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-02",
+   "topics": [
+    "Heat extremes",
+    "Land–atmosphere & LST"
+   ],
+   "read": "figures",
+   "found": "Global temperature thresholds at which plants show stress during soil moisture drought.",
+   "title_only": true,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Supercharged flood hazard potential fueled by compounding trends in climate and irrigation",
+   "doi": "10.1088/1748-9326/aec0b7",
+   "author": "Singer et al.",
+   "journal": "Environmental Research Letters",
+   "published": "2026-12-02",
+   "topics": [
+    "Fallow & cropland change",
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "The air over the Indus Basin has become wetter, and modeling suggests that irrigation adds to this and raises flood risk.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Dust–Cloud Vertical Configurations Influence the Effective Radius of Low‐Level Warm Clouds at Marine and Continental ARM Sites",
+   "doi": "10.1029/2026jd047854",
+   "author": "Gong et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-11-29",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "The effect of dust on warm cloud droplets depends on whether the dust sits above, inside, or below the cloud.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Future warming reshapes evapotranspiration partitioning in rainfed maize systems through atmospheric drying and canopy dynamics",
+   "doi": "10.1016/j.agrformet.2026.111648",
+   "author": "Zheng et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-02",
+   "topics": [
+    "Land–atmosphere & LST"
+   ],
+   "read": "abstract",
+   "found": "How future warming changes the split between evaporation and transpiration in rainfed maize.",
+   "title_only": true,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Long-Term Remotely Sensed Aerosol Climatology and Volume Size Distribution Regime Classification in Tucson, Arizona",
+   "doi": "10.1016/j.atmosenv.2026.122524",
+   "author": "Namdari et al.",
+   "journal": "Atmospheric Environment",
+   "published": "2026-11",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "A long record of aerosol amount and particle size over Tucson, Arizona.",
+   "title_only": true,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "From point to pixel: A radiative transfer–based physical upscaling framework for validating land surface temperature",
+   "doi": "10.1016/j.rse.2026.115793",
+   "author": "Cheng et al.",
+   "journal": "Remote Sensing of Environment",
+   "published": "2027-01",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Mapping & remote sensing"
+   ],
+   "read": "methods",
+   "found": "A physics-based way to compare point measurements of land surface temperature with satellite pixels.",
+   "title_only": true,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Interactive land in E3SM process-level models: impacts of land–atmosphere coupling in SCM and DP-SCREAM",
+   "doi": "10.5194/gmd-19-11351-2026",
+   "author": "Bogenschutz et al.",
+   "journal": "Geoscientific Model Development",
+   "published": "2026-11-26",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Modeling (WRF-Chem/E3SM)"
+   ],
+   "read": "methods",
+   "found": "Adds interactive land to two small E3SM setups. Interactive land was needed to reproduce the warm bias in 2 m temperature.",
+   "title_only": false,
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Global variability in wind erosion rates: A synthesis of measurement methods, environmental controls, and scale dependency",
+   "doi": "10.1016/j.aeolia.2026.101109",
+   "author": "Nan et al.",
+   "journal": "Aeolian Research",
+   "published": "2026-12",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "background",
+   "found": "A global synthesis of how wind erosion is measured, what controls it, and how it depends on scale.",
+   "title_only": true,
+   "added": "2026-12-04"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-03",
+   "topic": "El Niño and La Niña",
+   "place": "Pacific Ocean",
+   "headline": "A record El Niño will last until at least March 2027",
+   "text": "The World Meteorological Organization expects it to peak in December or January, and its effects to continue long after that.",
+   "source": "WMO",
+   "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+  }
+ ]
+}

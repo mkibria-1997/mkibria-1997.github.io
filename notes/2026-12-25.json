@@ -1,0 +1,246 @@
+{
+ "week_ending": "2026-12-25",
+ "closed": true,
+ "brief": "This week had several papers on finding and forecasting dust. The one to read first shows how often US satellite dust products miss dust that ground monitors record. In the news, El Niño floods and a record low in Arctic sea ice stood out.",
+ "papers": [
+  {
+   "title": "Evaluating Satellite Dust‐Detection Products in the United States and Estimating the Frequency, Size, and Duration of Satellite‐Detected Dust Plumes",
+   "doi": "10.1029/2026jd046824",
+   "author": "McGinnis et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-20",
+   "topics": [
+    "Dust & aerosol",
+    "Mapping & remote sensing"
+   ],
+   "read": "must",
+   "found": "The best of four GOES-16 dust products caught only 9% of the hours with high coarse dust at US ground monitors.",
+   "title_only": false,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "A New Favorable Wind–Temperature Configuration for Dust Emission and Targeted Meteorological Observation: Insights From the 2026 Spring Festival Transboundary Dust Storm Event Forecasting",
+   "doi": "10.1029/2026gl125951",
+   "author": "Yang et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-12-19",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "skim",
+   "found": "A wind and temperature pattern that favored dust in a Mongolia and North China storm that forecasts missed.",
+   "title_only": false,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Pre-onset soil dryness is associated with greater heatwave-object exposure",
+   "doi": "10.1016/j.wace.2026.101001",
+   "author": "Shi et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2027-03",
+   "topics": [
+    "Heat extremes",
+    "Land–atmosphere & LST",
+    "Exposure & health"
+   ],
+   "read": "skim",
+   "found": "Dry soil before a heatwave starts is linked to greater heatwave exposure.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Increasing reliance on irrigation heightens challenges for closing water-limited yield gaps in drylands under climate change",
+   "doi": "10.1016/j.agrformet.2026.111696",
+   "author": "He et al.",
+   "journal": "Agricultural and Forest Meteorology",
+   "published": "2027-03",
+   "topics": [
+    "Fallow & cropland change"
+   ],
+   "read": "skim",
+   "found": "How growing dependence on irrigation makes it harder to raise yields in dry regions.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+   "doi": "10.1029/2026gl125286",
+   "author": "Kumar et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-12-20",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "figures",
+   "found": "Fires burn far more area on days that are both hot and in drought, most of all in forests.",
+   "title_only": false,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Two decades of aerosol optical depth evolution from CAMS reanalysis",
+   "doi": "10.5194/acp-26-18027-2026",
+   "author": "Moustaka et al.",
+   "journal": "Atmospheric Chemistry and Physics",
+   "published": "2026-12-17",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "figures",
+   "found": "Compares 2003 to 2024 aerosol trends in the CAMS reanalysis with 178 ground stations.",
+   "title_only": false,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Heat wave activity in Mexico from 1980 to 2024",
+   "doi": "10.1016/j.wace.2026.101003",
+   "author": "Lugo Ríos et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2026-12",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "figures",
+   "found": "Heatwave trends in Mexico from 1980 to 2024.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Sub-daily persistence of compound hot-dry-windy extremes increases winter wheat yield risk in China",
+   "doi": "10.1016/j.wace.2026.101004",
+   "author": "Qiao et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2027-03",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "abstract",
+   "found": "Hot, dry, and windy hours in a row raise the risk of losing winter wheat in China.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Physicochemical variability of dust-emitting sediments across arid landscapes in Jordan",
+   "doi": "10.1016/j.aeolia.2026.101126",
+   "author": "González-Romero et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "abstract",
+   "found": "The physical and chemical properties of dust-emitting sediment across Jordan.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
+   "doi": "10.1038/s41467-026-80888-9",
+   "author": "De Luca et al.",
+   "journal": "Nature Communications",
+   "published": "2026-12-21",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "abstract",
+   "found": "Climate models show some skill in predicting record hot extremes a year ahead, mostly in the tropics.",
+   "title_only": false,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change",
+   "doi": "10.1016/j.rse.2026.115831",
+   "author": "Zhang et al.",
+   "journal": "Remote Sensing of Environment",
+   "published": "2027-03",
+   "topics": [
+    "Land–atmosphere & LST",
+    "Mapping & remote sensing"
+   ],
+   "read": "methods",
+   "found": "Combines deep learning with regression to estimate land surface temperature where land cover is changing.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Explainable GeoAI and deep learning for Aeolian dust dynamics: Spatial differential coupling of susceptibility and activation",
+   "doi": "10.1016/j.aeolia.2026.101130",
+   "author": "Valizadeh Kamran et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Dust & aerosol",
+    "Mapping & remote sensing"
+   ],
+   "read": "methods",
+   "found": "Uses explainable AI to separate where dust could come from and where it really does.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Multivariate bias correction of downscaled CMIP6 moist heatwave projections: The Climate Imprint–Markov-Chain-Aware Bias Correction (CI-MABC)",
+   "doi": "10.1016/j.wace.2026.100996",
+   "author": "Hong et al.",
+   "journal": "Weather and Climate Extremes",
+   "published": "2026-12",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "methods",
+   "found": "A way to correct several climate variables together in projections of humid heatwaves.",
+   "title_only": true,
+   "added": "2026-12-25"
+  },
+  {
+   "title": "Vertical Aerosol Flux Profiles in the Presence of Surface Emissions",
+   "doi": "10.1029/2026jd046483",
+   "author": "Ivanova et al.",
+   "journal": "Journal of Geophysical Research: Atmospheres",
+   "published": "2026-12-15",
+   "topics": [
+    "Dust & aerosol"
+   ],
+   "read": "methods",
+   "found": "Uses lidar to measure how much coarse dust leaves an uneven surface.",
+   "title_only": false,
+   "added": "2026-12-25"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-25",
+   "topic": "Storms and floods",
+   "place": "Kinshasa, DR Congo",
+   "headline": "Floods in Kinshasa kill at least 115 people",
+   "text": "About 5,600 households were affected. Poor drainage and fast city growth make flash floods there more dangerous.",
+   "source": "Al Jazeera",
+   "url": "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Heat and cold",
+   "place": "Israel",
+   "headline": "Tel Aviv has its hottest late December in 100 years",
+   "text": "The city reached 30 °C. The weather service said the country was 8 to 11 °C warmer than normal for this time of year.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/tel-aviv-temperature-breaks-100-year-record-for-late-december-monitor-says/"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "El Niño and La Niña",
+   "place": "South America",
+   "headline": "Floods linked to El Niño force thousands from their homes",
+   "text": "Paraguay, Peru, and Bolivia had heavy rain before the holidays. In Asunción, about 70,000 people were displaced.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Ocean and ice",
+   "place": "Arctic",
+   "headline": "Arctic sea ice is at a record low for the winter solstice",
+   "text": "On 21 December the ice covered less area than on that date in any year since 1978, in all the major datasets.",
+   "source": "Rick Thoman, Alaska climate specialist",
+   "url": "https://alaskaclimate.substack.com/p/arctic-sea-ice-at-winter-solstice"
+  }
+ ]
+}

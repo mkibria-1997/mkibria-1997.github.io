@@ -175,6 +175,40 @@ figcaption b{color:var(--ink)}
 .cv dd{margin:0}
 .cv dd b{font-weight:800}
 
+/* field notes */
+.week{padding-block:clamp(32px,4vw,52px)}
+.pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pick label{font-weight:700;margin-right:6px}
+.pick select,.pick button{min-height:46px;border:2px solid var(--leaf);border-radius:3px;background:#fff;color:var(--ink);font:700 16px Overpass,Arial,sans-serif;padding:0 14px}
+.pick button{color:var(--leaf);cursor:pointer}
+.pick button:hover:enabled{background:var(--leaf);color:#fff}
+.pick button:disabled{border-color:var(--line);color:var(--soft);cursor:default}
+.brief{margin-top:30px}
+.brief .voice{margin:14px 0 12px}
+.brief .note{margin:0}
+.filter{border:0;margin:26px 0 0;padding:0}
+.filter legend{padding:0;margin-bottom:8px;font-weight:700}
+.filter .choices{row-gap:8px}
+.filter .choices span{border-color:var(--leaf);color:var(--leaf);background:#fff}
+.filter .choices input:checked+span{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.filter .choices input:focus-visible+span{outline-color:var(--sky)}
+.reading{--mark:var(--line);display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px 48px;margin-top:40px;border-top:5px solid var(--mark);padding-top:20px}
+.reading.must{--mark:var(--heat)}
+.reading.skim{--mark:var(--straw)}
+.reading.figures{--mark:var(--sky)}
+.reading.methods,.reading.data{--mark:var(--leaf)}
+.reading.abstract,.reading.background{--mark:#8fa398}
+.reading>div p{margin:6px 0 0;color:var(--soft);font-size:16px;line-height:1.45}
+.reading ol{list-style:none;margin:0;padding:0}
+.reading li+li{margin-top:24px}
+.reading h4{margin:0;font-size:18.5px;line-height:1.3;font-weight:700}
+.reading li p,.news p{margin:6px 0 0;max-width:74ch}
+.reading .about,.news .about{display:block;font-size:15.5px;line-height:1.45;color:var(--soft)}
+.news{list-style:none;margin:30px 0 0;padding:0}
+.news li{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6px 48px;padding:24px 0;border-top:1px solid var(--line)}
+.news .side time{display:block;font-weight:800;font-size:19px;color:var(--leaf)}
+.news .side span{color:var(--soft)}
+
 footer{background:var(--deep);color:#fff;padding:clamp(44px,6vw,80px) var(--gutter)}
 footer a{color:#fff}
 footer h2{max-width:20ch}
@@ -199,7 +233,10 @@ footer .note{color:#cfe0d5}
   .panel .wrap,.dust,.about,.study,.changes,.cv,.path{grid-template-columns:minmax(0,1fr)}
   .about img{max-width:260px}
   .path{gap:26px}
-  .work li,.pubs li{grid-template-columns:minmax(0,1fr)}
+  .top nav a{font-size:15px}
+  .work li,.pubs li,.reading,.news li{grid-template-columns:minmax(0,1fr)}
+  .pick label{width:100%;order:-2}
+  .pick select{order:-1;width:100%}
   .cv dl{grid-template-columns:minmax(0,1fr);gap:2px}
   .cv dd{margin-bottom:16px}
   .moments figure:nth-child(n){grid-column:1/-1;grid-row:auto}
