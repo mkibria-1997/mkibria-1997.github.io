@@ -1,0 +1,42 @@
+[
+ {
+  "name": "CO₂ in the air",
+  "value": "431.0",
+  "unit": "ppm",
+  "compare": "427.6 ppm in the same week a year before",
+  "date": "2026-12-20",
+  "when": "Week of 20 December 2026",
+  "source": "NOAA, Mauna Loa",
+  "url": "https://gml.noaa.gov/ccgg/trends/"
+ },
+ {
+  "name": "Global temperature",
+  "value": "+1.74",
+  "unit": "°C",
+  "compare": "compared with an average November in 1951 to 1980",
+  "date": "2026-11",
+  "when": "November 2026",
+  "source": "NASA GISTEMP",
+  "url": "https://data.giss.nasa.gov/gistemp/"
+ },
+ {
+  "name": "Arctic sea ice",
+  "value": "11.83",
+  "unit": "million km²",
+  "compare": "12% below the 1981 to 2010 average for this date",
+  "date": "2026-12-28",
+  "when": "28 December 2026",
+  "source": "NSIDC",
+  "url": "https://nsidc.org/sea-ice-today"
+ },
+ {
+  "name": "Tropical Pacific Ocean",
+  "value": "+3.6",
+  "unit": "°C",
+  "compare": "compared with 1991 to 2020. Above +0.5 points to El Niño, below −0.5 to La Niña",
+  "date": "2026-12-23",
+  "when": "Week of 23 December 2026",
+  "source": "NOAA, Niño 3.4 region",
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/"
+ }
+]
