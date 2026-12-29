@@ -56,8 +56,11 @@
         const item = make('li'), title = make('h4'), about = make('p', '', 'about');
         title.append(link(p.title, `https://doi.org/${p.doi}`));
         about.append(`${p.author}, `, make('i', p.journal), `, ${say(p.published)}`);
-        if (p.title_only) about.append('. Judged from the title only');
-        item.append(title, make('p', p.found), about);
+        if (p.auto) about.append('. Collected automatically, not checked');
+        else if (p.title_only) about.append('. Judged from the title only');
+        item.append(title);
+        if (p.found) item.append(make('p', p.found));
+        item.append(about);
         list.append(item);
       }
       group.append(head, list);
@@ -74,8 +77,10 @@
       when.dateTime = n.date;
       side.append(when, make('span', n.topic));
       title.append(link(n.headline, n.url));
-      from.textContent = `${n.place}. Source: ${n.source}`;
-      main.append(title, make('p', n.text), from);
+      from.textContent = `${n.place ? `${n.place}. ` : ''}Source: ${n.source}${n.auto ? '. Collected automatically' : ''}`;
+      main.append(title);
+      if (n.text) main.append(make('p', n.text));
+      main.append(from);
       item.append(side, main);
       return item;
     }));

@@ -27,7 +27,7 @@ for path in sorted(folder.glob('20*.json')):
     if week['closed'] and not week['brief']:
         bad('a closed week needs a brief')
     for paper in week['papers']:
-        if set(paper) != PAPER:
+        if set(paper) - {'auto'} != PAPER:
             bad(f"wrong fields: {paper.get('title')}")
         if paper['read'] not in READ:
             bad(f"unknown reading suggestion: {paper['read']}")
@@ -37,7 +37,7 @@ for path in sorted(folder.glob('20*.json')):
             bad(f"{paper['doi']} is already in {seen[paper['doi']]}")
         seen[paper['doi']] = name
     for item in week['news']:
-        if set(item) != NEWS:
+        if set(item) - {'auto'} != NEWS:
             bad(f"wrong fields: {item.get('headline')}")
         if item['topic'] not in TOPICS:
             bad(f"unknown topic: {item['topic']}")

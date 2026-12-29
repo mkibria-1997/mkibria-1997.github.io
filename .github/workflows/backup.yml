@@ -1,0 +1,37 @@
+# Free backup for the Field Notes page. GitHub starts it every day, and it sleeps while Claude is working.
+# The rules are in notes/backup.py. To run it now: Actions tab > Field Notes backup > Run workflow.
+name: Field Notes backup
+on:
+  schedule:
+    - cron: '47 16 * * *'      # every day at 16:47 UTC
+  workflow_dispatch:
+  push:
+    paths: [notes/backup.py, .github/workflows/backup.yml]   # after an edit: only a test, nothing is saved
+permissions:
+  contents: write
+  pages: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Test after an edit
+        if: github.event_name == 'push'
+        run: python3 notes/backup.py --test
+      - name: Collect papers and news
+        if: github.event_name != 'push'
+        run: python3 notes/backup.py && python3 notes/check.py
+      - name: Save the notes if they changed
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add notes/*.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update field notes (free backup)"
+          git pull --rebase && git push
+          # A commit made here does not refresh the website by itself, so ask for it.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "The website is not published yet"
