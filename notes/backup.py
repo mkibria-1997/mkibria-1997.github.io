@@ -78,10 +78,12 @@ FEEDS = {
     'Al Jazeera': 'https://www.aljazeera.com/xml/rss/all.xml',
     'France 24': 'https://www.france24.com/en/environment/rss',
     'DW': 'https://rss.dw.com/rdf/rss-en-environment',
-    'NASA Earth Observatory': 'https://earthobservatory.nasa.gov/feeds/earth-observatory.rss',
+    'CBS News': 'https://www.cbsnews.com/latest/rss/science',
+    'NOAA Research': 'https://research.noaa.gov/feed/',
+    'NOAA Climate.gov': 'https://www.climate.gov/feeds/news-features.rss',
     'NASA': 'https://www.nasa.gov/earth/feed/',
-    'WMO': 'https://wmo.int/rss.xml',
-    'NSIDC': 'https://nsidc.org/rss.xml',
+    'WMO': 'https://wmo.int/media/news/rss.xml',
+    'NSIDC': 'https://nsidc.org/sea-ice-today/rss.xml',
 }
 # The first topic with a matching whole word or phrase in the headline is used. No match, no news.
 NEWS_WORDS = {
@@ -162,12 +164,11 @@ def reading_suggestion(title, topics):
 def find_papers(today, known):
     """Step 2. Ask Crossref for new papers in each journal and keep those that match the words above."""
     since = today - dt.timedelta(days=LOOK_BACK_DAYS)
-    query = 'fallow cropland irrigation dust heatwave drought land surface temperature soil moisture evapotranspiration'
     found = []
     for journal, issn in JOURNALS.items():
         address = 'https://api.crossref.org/works?' + urllib.parse.urlencode({
-            'query.bibliographic': query, 'filter': f'issn:{issn},from-created-date:{since},type:journal-article',
-            'rows': 100, 'select': 'DOI,title,author,published'})
+            'filter': f'issn:{issn},from-created-date:{since},type:journal-article',
+            'rows': 1000, 'select': 'DOI,title,author,published'})
         try:
             items = json.loads(download(address))['message']['items']
         except Exception as error:                 # one journal must not stop the others
@@ -255,13 +256,12 @@ def find_news(today, known_links, headlines):
             headlines.append(headline)
             kept += 1
         print(f'{source}: {len(entries)} headlines, {kept} match')
-    # Different topics first, so that one big story does not fill the day
+    # One item for each topic, so that one big story does not fill the day
     found.sort(key=lambda item: item['date'], reverse=True)
     chosen = []
     for item in found:
         if item['topic'] not in [other['topic'] for other in chosen]:
             chosen.append(item)
-    chosen += [item for item in found if item not in chosen]
     return chosen[:NEWS_A_DAY]
 
 
