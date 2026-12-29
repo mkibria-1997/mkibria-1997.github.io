@@ -103,6 +103,18 @@
   const go = id => { history.replaceState(null, '', `#${id}`); open(id).catch(failed); };
   const fromAddress = () => (weeks.includes(location.hash.slice(1)) ? location.hash.slice(1) : null);
 
+  // The strip at the top. notes/planet.py writes notes/numbers.json every day.
+  fetch('notes/numbers.json', { cache: 'no-cache' }).then(r => r.json()).then(numbers => {
+    $('number-list').replaceChildren(...numbers.map(n => {
+      const box = make('div'), value = make('dd', '', 'value'), from = make('dd', '', 'from');
+      value.append(make('b', n.value), ` ${n.unit}`);
+      from.append(`${n.when}. `, link(n.source, n.url));
+      box.append(make('dt', n.name), value, make('dd', n.compare), from);
+      return box;
+    }));
+    $('numbers').hidden = false;
+  }).catch(() => {});                                     // no numbers, no strip
+
   fetch('notes/index.json', { cache: 'no-cache' }).then(r => r.json()).then(index => {
     weeks = index.weeks;                                  // newest first
     $('week').replaceChildren(...weeks.map(id => new Option(`Week ending ${say(id)}`, id)));

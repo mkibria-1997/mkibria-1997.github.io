@@ -17,6 +17,7 @@ A plain HTML, CSS, and JavaScript website. Nothing to install and nothing to bui
 | Dust animation | `js/dust.js` (map) and `js/road.js` (road picture) |
 | Field Notes: papers, news, weekly summary | `notes/`, one file for each week, named by its Friday |
 | Field Notes: reading suggestions and their meaning | the top of `js/notes.js` |
+| Field Notes: the four planet numbers | `notes/planet.py`, which GitHub runs every day (`.github/workflows/numbers.yml`) |
 | Visitor counting | `js/visits.js` (write your GoatCounter code there) |
 
 To see it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000.

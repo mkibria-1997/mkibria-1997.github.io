@@ -176,6 +176,15 @@ figcaption b{color:var(--ink)}
 .cv dd b{font-weight:800}
 
 /* field notes */
+.numbers{background:var(--deep);color:#fff;padding:clamp(30px,3.6vw,48px) var(--gutter)}
+.numbers h2{font-size:23px}
+.numbers dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px;margin:22px 0 0}
+.numbers dt{font-weight:700}
+.numbers dd{margin:0;font-size:15.5px;line-height:1.45}
+.numbers .value{font-size:18px;font-weight:700;margin:4px 0 6px}
+.numbers b{font-size:42px;line-height:1.1;font-weight:800;color:var(--straw);font-variant-numeric:tabular-nums}
+.numbers .from{margin-top:8px;color:#cfe0d5}
+.numbers a{color:#fff}
 .week{padding-block:clamp(32px,4vw,52px)}
 .pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .pick label{font-weight:700;margin-right:6px}
@@ -217,6 +226,7 @@ footer .links a{padding:10px 0}
 footer .note{color:#cfe0d5}
 
 @media(max-width:1000px){
+  .numbers dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fluxes{grid-template-columns:repeat(2,minmax(0,1fr))}
   .valley{height:auto;overflow:visible;background:none}
   .intro{position:static;width:auto;height:auto;padding:32px var(--gutter)}

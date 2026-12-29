@@ -1,0 +1,31 @@
+# GitHub runs this every day for free. It updates the four numbers on the Field Notes page.
+# To run it now: Actions tab > Planet numbers > Run workflow.
+name: Planet numbers
+on:
+  schedule:
+    - cron: '23 14 * * *'      # every day at 14:23 UTC
+  workflow_dispatch:
+  push:
+    paths: [notes/planet.py, .github/workflows/numbers.yml]
+permissions:
+  contents: write
+  pages: write
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 notes/planet.py
+      - name: Save the numbers if they changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add notes/numbers.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the planet numbers"
+          git pull --rebase && git push
+          # A commit made here does not refresh the website by itself, so ask for it.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "The website is not published yet"
