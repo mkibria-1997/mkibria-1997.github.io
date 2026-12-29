@@ -16,6 +16,7 @@ Try it without saving anything: python3 notes/backup.py --test
 import collections
 import datetime as dt
 import email.utils
+import gzip
 import html
 import json
 import pathlib
@@ -79,11 +80,7 @@ FEEDS = {
     'France 24': 'https://www.france24.com/en/environment/rss',
     'DW': 'https://rss.dw.com/rdf/rss-en-environment',
     'CBS News': 'https://www.cbsnews.com/latest/rss/science',
-    'NOAA Research': 'https://research.noaa.gov/feed/',
-    'NOAA Climate.gov': 'https://www.climate.gov/feeds/news-features.rss',
     'NASA': 'https://www.nasa.gov/earth/feed/',
-    'WMO': 'https://wmo.int/media/news/rss.xml',
-    'NSIDC': 'https://nsidc.org/sea-ice-today/rss.xml',
 }
 # The first topic with a matching whole word or phrase in the headline is used. No match, no news.
 NEWS_WORDS = {
@@ -113,7 +110,10 @@ READ_ORDER = ['must', 'skim', 'figures', 'abstract', 'methods', 'data', 'backgro
 def download(url):
     request = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; https://mkibria-1997.github.io)'})
     with urllib.request.urlopen(request, timeout=60) as answer:
-        return answer.read()
+        data = answer.read()
+    if data[:2] == b'\x1f\x8b':                 # some sites send compressed files
+        data = gzip.decompress(data)
+    return data
 
 
 def clean(text):
@@ -156,7 +156,7 @@ def reading_suggestion(title, topics):
         return 'background'
     if any(word in title for word in ['algorithm', 'framework', 'deep learning', 'machine learning', 'retrieval', 'parameteriz', 'v1.', 'v2.']):
         return 'methods'
-    if len(topics) > 1 or 'united states' in title or 'california' in title:
+    if len(topics) > 1 or 'united states' in title or 'u.s.' in title or 'california' in title:
         return 'skim'
     return 'abstract'
 
