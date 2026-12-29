@@ -211,6 +211,7 @@ footer .note{color:#cfe0d5}
   .sat svg{display:none}
   .depth{grid-template-columns:130px minmax(0,1fr)}
   .choices span{padding:0 11px}
-  .swipe .tag{font-size:14px;padding:5px 9px 3px;top:10px}
+  .swipe .tag{font-size:13px;padding:4px 7px 2px;top:8px}
+  .swipe .tag.l{left:8px}.swipe .tag.r{right:8px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.energy .flow{animation:none}}

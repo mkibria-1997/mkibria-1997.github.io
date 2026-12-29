@@ -79,7 +79,7 @@
     p.setAttribute('transform', `translate(${left} 0)`);
     f.setAttribute('transform', `translate(${Math.min(right, 790)} 0)`);
     p.style.opacity = left < 150 ? 0 : 1;            // not enough room left for the arrows
-    f.style.opacity = handle > 690 ? 0 : 1;           // the arrows would leave the fallowed field
+    f.style.opacity = handle > 645 ? 0 : 1;           // the arrows would leave the fallowed field
   }
   slider.addEventListener('input', follow);
   follow();
