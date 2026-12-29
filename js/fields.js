@@ -17,12 +17,11 @@
   const stage = document.querySelector('.stage');
   const canvas = stage.querySelector('canvas');
   const holder = stage.querySelector('.fields');
-  const intro = document.querySelector('.intro');
   const number = document.getElementById('warm');
   const words = document.getElementById('warm-words');
   const pen = canvas.getContext('2d');
 
-  let cover = 'bare', rows = 5, cols = 0, size = 0, blocked = 0, blockedRows = 0;
+  let cover = 'bare', rows = 5, cols = 0, size = 0;
   let fallowed = new Set();
   let started = false;
 
@@ -121,21 +120,13 @@
     const ratio = Math.min(devicePixelRatio || 1, 2);
     canvas.width = box.width * ratio; canvas.height = box.height * ratio;
     pen.setTransform(ratio, 0, 0, ratio, 0, 0);
-    // On a wide screen the introduction covers whole fields in the top left corner.
-    // It must fit the empty margin on the left, about 450 px of text, and a little space on the right.
-    const space = getComputedStyle(intro), needed = parseFloat(space.paddingLeft) + 450 + parseFloat(space.paddingRight);
-    blocked = wide ? Math.min(Math.ceil(needed / size), cols - 2) : 0;
-    blockedRows = wide ? 4 : 0;
-    intro.style.width = wide ? blocked * size + 'px' : '';
-    intro.style.height = wide ? blockedRows * size + 'px' : '';
     if (!started) {                                  // start with two fallowed fields
-      fallowed.add(wide ? key(1, blocked + 1) : key(1, 1));
-      if (cols - blocked > 4) fallowed.add(key(3, blocked + 3));
+      fallowed.add(key(1, 1));
+      if (cols > 4) fallowed.add(key(3, 3));
       started = true;
     }
     holder.replaceChildren();
     for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
-      if (r < blockedRows && c < blocked) continue;
       const b = document.createElement('button');
       b.type = 'button';
       b.style.cssText = `left:${c * size}px;top:${r * size}px;width:${size}px;height:${size}px`;
