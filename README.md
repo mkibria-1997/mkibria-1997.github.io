@@ -1,6 +1,7 @@
 # Personal website of Md Minhazul Kibria
+The purpose of this website is to introduce myself, my research focus, and my interests in research and outside of research. 
 
-A plain HTML, CSS and JavaScript website. Nothing to install and nothing to build.
+A plain HTML, CSS, and JavaScript website. Nothing to install and nothing to build.
 
 | What to change | Where |
 |---|---|
