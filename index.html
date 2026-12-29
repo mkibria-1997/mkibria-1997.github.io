@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Minhazul Kibria</title>
+<meta name="description" content="PhD candidate at UC Merced. I study how fallowed farmland changes heat, water, and dust in California and beyond.">
+<meta property="og:title" content="Md Minhazul Kibria">
+<meta property="og:description" content="PhD candidate at UC Merced. I study how fallowed farmland changes heat, water, and dust in California and beyond.">
+<meta property="og:image" content="images/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="name" href="index.html">Minhazul Kibria</a>
+  <nav aria-label="Main"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="cv.html">CV</a><a href="index.html#about">About</a></nav>
+</div></header>
+
+<main id="main">
+<section class="valley" aria-label="Introduction">
+  <div class="intro">
+    <div class="who">
+      <img src="images/portrait.jpg" alt="Portrait of Minhazul Kibria" width="900" height="906">
+      <div><h1>Md Minhazul Kibria</h1></div>
+    </div>
+    <p class="role">PhD candidate, Environmental Systems<br>University of California, Merced</p>
+    <p class="lead">I study what happens to the heat, water, and air around a farm when a field is left unplanted.</p>
+    <div class="buttons">
+      <a class="button" href="research.html">See my research</a>
+      <a class="button plain" href="files/Kibria_CV.pdf">Download CV</a>
+    </div>
+  </div>
+  <div class="stage"><canvas aria-hidden="true"></canvas><div class="fields" role="group" aria-label="Crop fields. Press one to leave it fallowed."></div></div>
+</section>
+
+<section class="panel" aria-label="Field controls"><div class="wrap">
+  <p class="tip"><strong>Click a green field to leave it fallowed.</strong> Each small square is 30 m wide, the same size as a Landsat pixel. The colors show how much warmer the nearby cropland gets.</p>
+  <fieldset><legend>How bare is the fallowed soil?</legend>
+    <div class="choices">
+      <label><input type="radio" name="cover" value="bare" checked><span>Bare</span></label>
+      <label><input type="radio" name="cover" value="sparse"><span>Some plants</span></label>
+      <label><input type="radio" name="cover" value="green"><span>Vegetated</span></label>
+    </div>
+  </fieldset>
+  <div class="read" aria-live="polite"><b id="warm">+5.9 °C</b><span id="warm-words">on cropland right beside a fallowed field</span><br><button type="button" id="replant">Plant every field again</button></div>
+</div></section>
+<div class="source"><div class="wrap"><p class="note">The fields are a drawing. The warming is measured: average land surface temperature from Landsat 8 over the Central Valley, June to August, 2013 to 2022 (<a href="https://doi.org/10.31223/X5CX6D">preprint</a>, Fig. 2e). Where two fallowed fields are close, the drawing uses the closer one.</p></div></div>
+
+<section class="band"><div class="wrap">
+  <h2>When a crop field becomes fallow, its neighbors feel it</h2>
+  <p class="lead">Drag the handle from right to left. The middle field is planted on one side and fallowed on the other.</p>
+  <div class="swipe">
+    <div id="planted"></div><div class="after" id="fallow"></div>
+    <span class="tag l">Planted</span><span class="tag r">Fallowed</span>
+    <input type="range" min="0" max="100" value="42" aria-label="Compare the planted field with the fallowed field"><span class="bar"></span>
+  </div>
+  <dl class="changes">
+    <div><dt>Heat</dt><dd><b>up to 6 °C</b>warmer land surface on the cropland beside a bare fallowed field</dd></div>
+    <div><dt>Water</dt><dd><b>up to 40%</b>more water needed by the crops closest to the fallowed field</dd></div>
+    <div><dt>Harvest</dt><dd><b>up to 5%</b>lower corn yield, mostly within the first 100 m</dd></div>
+  </dl>
+  <p class="note" style="margin-top:26px">The picture is a drawing. The numbers are from <a href="https://doi.org/10.31223/X5CX6D">Fallowed Heat Island</a>, a preprint that is under review.</p>
+</div></section>
+
+<section class="band sky"><div class="wrap">
+  <h2>This is a real one, in Fresno County</h2>
+  <p class="lead">On the left, a fallowed field (gold) sits inside dark, irrigated cropland. Drag to see the same ground as Landsat 8 measured it in the summer of 2015. The fallowed field was about 10 to 15 °C hotter than the crops around it.</p>
+  <div class="swipe">
+    <img src="images/field-satellite.jpg" width="1600" height="706" alt="Satellite image of a square fallowed field, marked in gold, surrounded by dark green cropland">
+    <div class="after"><img src="images/field-temperature.jpg" width="1600" height="706" alt="Land surface temperature of the same area. The fallowed field is dark red and the cropland is blue and green"></div>
+    <span class="tag l">From above</span><span class="tag r">Surface temperature</span>
+    <input type="range" min="0" max="100" value="46" aria-label="Compare the satellite image with surface temperature"><span class="bar"></span>
+  </div>
+  <div class="scale"><span>30 °C</span><i style="background:linear-gradient(90deg,#00f,#40bfe0 40%,#40e085 46%,#35d135 53%,#fff31a 62%,#ff8c1a 75%,#f01010 86%,#8c1a10)"></i><span>60 °C</span></div>
+  <p class="note">Surface temperature: Landsat 8, average of June to August 2015. Fallowed pixels: USDA Cropland Data Layer. Background: Map data ©2025 Google, imagery ©2025 Airbus, Maxar Technologies. From Fig. 1 of the <a href="https://doi.org/10.31223/X5CX6D">preprint</a>.</p>
+</div></section>
+
+<section class="band straw"><div class="wrap dust">
+  <div class="storm"><img src="images/dust-2021-satellite.jpg" width="1324" height="1304" alt="Satellite image of central California on 11 October 2021 with gray dust along the Central Valley"><canvas aria-hidden="true"></canvas><button class="button" type="button">Play the dust</button></div>
+  <div>
+    <h2>Dry, bare fields also become dust</h2>
+    <p class="lead">On 11 October 2021, strong wind lifted dust along the San Joaquin Valley. It covered close to 15,000 km² and people could not see far on the roads.</p>
+    <p>We found that the Central Valley has about 77% of the fallowed land in California, and that this land is associated with about 88% of the major dust events caused by human activity.</p>
+    <div class="depth"><img src="images/dust-2021-optical-depth.png" width="617" height="648" alt="Map of dust optical depth over California, highest over the San Joaquin Valley"><p class="note">How thick the dust was that day, measured as dust optical depth by MODIS. Red is the thickest.</p></div>
+    <p class="note" style="margin-top:18px">Image and map: <a href="https://doi.org/10.1038/s43247-025-02306-0">Adebiyi, Kibria et al. (2025)</a>, Fig. 1, CC BY 4.0, cropped. Satellite image from NASA Worldview. The moving grains only show the wind direction. They are not data.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What I am working on</h2>
+  <ul class="work">
+    <li><span class="status">Published, 2025</span><div><h3><a href="research.html#dust">Fallowed land is the main source of human-caused dust in California</a></h3><p>I processed the satellite and land data and did the IMPROVE dust and drought analysis.</p></div></li>
+    <li><span class="status">Published, 2026</span><div><h3><a href="research.html#october">The October 2021 dust storm, with and without fallowed land</a></h3><p>I prepared the 30 m vegetation and fallowed-land maps for the WRF dust simulations led by UC Davis.</p></div></li>
+    <li><span class="status review">Under review</span><div><h3><a href="research.html#heat-island">Fallowed Heat Island</a></h3><p>My first-author study of how one hot field affects the temperature, water use, and yield of the crops next to it.</p></div></li>
+    <li><span class="status prep">In preparation</span><div><h3><a href="research.html#heatwaves">Fallowed land and heatwaves</a></h3><p>Are heatwaves more intense where more land is fallowed? I use 4 km daily temperature data over the United States.</p></div></li>
+    <li><span class="status prep">In preparation</span><div><h3><a href="research.html#mapping">Finding fallowed land from space</a></h3><p>With Pacific Northwest National Laboratory, I test if satellite embeddings can map fallowed cropland outside the places where the model was trained.</p></div></li>
+  </ul>
+  <div class="buttons"><a class="button" href="publications.html">All publications</a></div>
+</div></section>
+
+<section class="band sky" id="about"><div class="wrap about">
+  <img src="images/portrait.jpg" width="900" height="906" alt="Minhazul Kibria">
+  <div>
+    <h2>Why I study fallowed land</h2>
+    <div class="voice">
+      <p>Fallowed agricultural lands are fields that are left unplanted for a season or two so that the soil can recover its nutrients. Fallowing has some benefits for the farm, but we do not know yet how much it affects everything around the field, such as the nearby crops, evapotranspiration, soil moisture, heatwaves, and mineral dust.</p>
+      <p>This is why I look at fallowed land. I want to understand its impact on the environment and air quality, and also on meteorological factors such as precipitation and snow. I like to study how a change in agricultural land can change the environment we live in and the atmosphere above us.</p>
+    </div>
+    <ol class="path">
+      <li><b>Sylhet, Bangladesh</b>BSc in Physics, SUST, 2019</li>
+      <li><b>Trieste, Italy</b>Diploma in Earth System Physics, ICTP, 2022</li>
+      <li><b>Merced, California</b>PhD in Environmental Systems, since 2023</li>
+    </ol>
+    <p style="margin-top:32px">Outside of research, I play chess and cricket, and I enjoy hiking, cycling, and reading. If you share any of these, feel free to write to me.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Moments I want to remember</h2>
+  <div class="moments">
+    <figure><img src="images/ams-2025-talk.jpg" width="1600" height="631" loading="lazy" alt="Minhazul giving a talk at a podium beside a slide titled Cropland Heat Island"><figcaption><b>New Orleans, January 2025.</b> My first conference talk, at the 105th AMS Annual Meeting. The project was still called “Cropland Heat Island”.</figcaption></figure>
+    <figure><img src="images/noaa-boulder-2024.jpg" width="1600" height="1200" loading="lazy" alt="Group photo in front of the NOAA building in Boulder"><figcaption><b>Boulder, July 2024.</b> Visiting the NOAA lab during the NSF NCAR Advanced Study Program summer colloquium.</figcaption></figure>
+    <figure><img src="images/poster-2024.jpg" width="1400" height="1050" loading="lazy" alt="Minhazul standing beside his poster about fallowed land and dust"><figcaption><b>Merced, March 2024.</b> My first poster, about fallowed land and dust.</figcaption></figure>
+    <figure><img src="images/ictp-thesis-2022.jpg" width="1280" height="963" loading="lazy" alt="Minhazul standing in front of his thesis title slide at ICTP"><figcaption><b>Trieste, August 2022.</b> Defending my diploma thesis at ICTP, on how mountains shape the monsoon rain over Bangladesh.</figcaption></figure>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>If you work on land, dust, or heat, I would like to hear from you.</h2>
+  <div class="links">
+    <a href="mailto:mkibria@ucmerced.edu">mkibria@ucmerced.edu</a>
+    <a href="https://scholar.google.com/citations?user=mXbiu54AAAAJ">Google Scholar</a>
+    <a href="https://github.com/mkibria-1997">GitHub</a>
+    <a href="https://orcid.org/0009-0006-1057-6355">ORCID</a>
+    <a href="https://www.linkedin.com/in/minhazul-kibria">LinkedIn</a>
+    <a href="https://www.researchgate.net/profile/Minhazul-Kibria-2">ResearchGate</a>
+  </div>
+  <p class="note">Aerosol-Climate Research Lab, University of California, Merced. I made this site from my own research and photos, with help from an AI assistant for the code and the writing.</p>
+</div></footer>
+<script src="js/fields.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/swipe.js"></script>
+<script src="js/dust.js"></script>
+</body>
+</html>

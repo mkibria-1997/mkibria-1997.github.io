@@ -1,0 +1,31 @@
+# Personal website of Md Minhazul Kibria
+
+A plain HTML, CSS and JavaScript website. Nothing to install and nothing to build.
+
+| What to change | Where |
+|---|---|
+| Text on the home page | `index.html` |
+| Projects and their status | `index.html` and `research.html` |
+| Papers | `publications.html` |
+| CV page, CV file | `cv.html`, `files/Kibria_CV.pdf` |
+| Photos and figures | `images/` |
+| Colors and fonts | the top of `css/style.css` |
+| Clickable fields | `js/fields.js` (warming values are at the top) |
+| Planted and fallowed drawing | `js/scene.js` |
+| Drag-to-compare sliders | `js/swipe.js` |
+| Dust animation | `js/dust.js` |
+
+To see it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+To update the live site:
+
+```bash
+git add .
+git commit -m "Describe what changed"
+git push
+```
+
+## Sources
+- Warming values, field images and heat diagram: Kibria, Adebiyi & Abatzoglou, *Fallowed Heat Island*, preprint, https://doi.org/10.31223/X5CX6D
+- Dust images: Adebiyi, Kibria et al. (2025), https://doi.org/10.1038/s43247-025-02306-0, CC BY 4.0, cropped. Satellite image from NASA Worldview.
+- Fonts: Overpass and Source Serif 4, SIL Open Font License.
