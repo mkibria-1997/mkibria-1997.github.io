@@ -122,7 +122,9 @@
     canvas.width = box.width * ratio; canvas.height = box.height * ratio;
     pen.setTransform(ratio, 0, 0, ratio, 0, 0);
     // On a wide screen the introduction covers whole fields in the top left corner.
-    blocked = wide ? Math.min(Math.ceil(520 / size), cols - 2) : 0;
+    // It must fit the empty margin on the left, about 450 px of text, and a little space on the right.
+    const space = getComputedStyle(intro), needed = parseFloat(space.paddingLeft) + 450 + parseFloat(space.paddingRight);
+    blocked = wide ? Math.min(Math.ceil(needed / size), cols - 2) : 0;
     blockedRows = wide ? 4 : 0;
     intro.style.width = wide ? blocked * size + 'px' : '';
     intro.style.height = wide ? blockedRows * size + 'px' : '';
