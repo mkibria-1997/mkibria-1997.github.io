@@ -10,6 +10,7 @@ A plain HTML, CSS, and JavaScript website. Nothing to install and nothing to bui
 | Papers | `publications.html` |
 | CV page, CV file | `cv.html`, `files/Kibria_CV.pdf` |
 | Photos and figures | `images/` |
+| Add a photo to Memorable Moments | put it in `images/`, then follow the note under the last photo in `index.html` |
 | Colors and fonts | the top of `css/style.css` |
 | Clickable fields | `js/fields.js` (warming values are at the top) |
 | Planted and fallowed drawing | `js/scene.js` |
