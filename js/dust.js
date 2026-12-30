@@ -50,7 +50,7 @@
   watcher.observe(canvas);
   watcher.observe(roadCanvas);
   // Play only while the image is on screen, and never by itself if the visitor prefers less motion.
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) road.hold(5);      // a still picture with some dust
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) road.hold(12.5);      // a still picture with some dust
   else {
     let touched = false;
     button.addEventListener('click', () => touched = true);
