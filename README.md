@@ -34,6 +34,8 @@ git push
 
 After you edit a file in `notes/`, run `python3 notes/check.py` to find mistakes.
 
+To make a new link open in a new tab, write it like this: `<a href="https://..." target="_blank" rel="noopener">text</a>`.
+
 ## Sources
 - Warming values, field images and heat diagram: Kibria, Adebiyi & Abatzoglou, *Fallowed Heat Island*, preprint, https://doi.org/10.31223/X5CX6D
 - Dust images: Adebiyi, Kibria et al. (2025), https://doi.org/10.1038/s43247-025-02306-0, CC BY 4.0, cropped. Satellite image from NASA Worldview.

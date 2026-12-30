@@ -22,6 +22,8 @@
   const link = (text, url) => {
     const a = make('a', text);
     if (/^https:\/\//.test(url)) a.href = url;
+    a.target = '_blank';                                  // open in a new tab
+    a.rel = 'noopener';
     return a;
   };
   // "2026-12-25" -> "25 December 2026", "2027-03" -> "March 2027"
