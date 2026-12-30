@@ -79,7 +79,7 @@ p{margin:0 0 1em;max-width:66ch}
 .dot{width:18px;height:18px;margin-right:9px;border:2px solid #fff;border-radius:2px;background:#cda56b}
 .dot.sparse{background:radial-gradient(circle at 30% 32%,#8fa653 0 22%,transparent 24%),radial-gradient(circle at 72% 68%,#8fa653 0 22%,transparent 24%),#cfae74}
 .dot.veg{background:#b8cf80}
-.read{font-variant-numeric:tabular-nums}
+.read{font-variant-numeric:tabular-nums;min-height:150px}
 .read b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--straw)}
 .panel button{background:none;border:0;color:#fff;font-weight:600;font-size:15px;font-family:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:10px 0}
 

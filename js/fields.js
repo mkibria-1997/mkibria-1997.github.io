@@ -108,7 +108,7 @@
       if (t < .06) continue;
       const k = Math.min(t / 5.9, 1);                // 0 = no warming, 1 = about 6 deg C
       const color = [252 - 58 * k, 206 - 178 * Math.pow(k, .8), 58 - 40 * k];   // yellow to red
-      pen.fillStyle = `rgba(${color.map(Math.round)},${Math.min(.9, 1.15 * Math.pow(k, .55)).toFixed(2)})`;
+      pen.fillStyle = `rgba(${color.map(Math.round)},${Math.min(.9, .95 * Math.pow(k, .8)).toFixed(2)})`;
       pen.fillRect(px * p, py * p, p + .5, p + .5);
     }
   }
@@ -136,7 +136,9 @@
   function summary() {
     if (!fallowed.size) { number.textContent = '0 °C'; words.textContent = 'All fields are planted. Click one.'; return; }
     number.textContent = '+' + WARMING[cover][0].toFixed(1) + ' °C';
-    words.textContent = 'on cropland right beside a fallowed field';
+    words.textContent = cover === 'green'
+      ? 'right beside the field, near zero after 100 m. Weeds are not irrigated like crops.'
+      : 'on cropland right beside a fallowed field';
   }
 
   function layout() {
