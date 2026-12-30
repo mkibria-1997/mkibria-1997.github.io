@@ -21,11 +21,11 @@
  },
  {
   "name": "Arctic sea ice",
-  "value": "11.83",
+  "value": "11.95",
   "unit": "million km²",
-  "compare": "12% below the 1981 to 2010 average for this date",
-  "date": "2026-12-28",
-  "when": "28 December 2026",
+  "compare": "11% below the 1981 to 2010 average for this date",
+  "date": "2026-12-29",
+  "when": "29 December 2026",
   "source": "NSIDC",
   "url": "https://nsidc.org/sea-ice-today"
  },
