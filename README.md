@@ -21,6 +21,8 @@ A plain HTML, CSS, and JavaScript website. Nothing to install and nothing to bui
 | Field Notes: the four planet numbers | `notes/planet.py`, which GitHub runs every day (`.github/workflows/numbers.yml`) |
 | Field Notes: free backup when Claude is not running | `notes/backup.py` (settings and keywords are at the top) |
 | Hours when GitHub runs the free programs | `.github/workflows/numbers.yml` and `.github/workflows/backup.yml` |
+| Energy arrows on the planted and fallowed picture (width, color, movement) | the list at the top of `js/scene.js` |
+| The 3D farm pictures | made with Blender from `tools/farm.py`, then finished with `tools/grade.py` |
 | Visitor counting | `js/visits.js` (write your GoatCounter code there) |
 
 To see it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000.

@@ -1,86 +1,136 @@
-/* Draws the same farm twice as an SVG picture: once with the middle field planted
-   and once with it fallowed. The two pictures go into the first drag-to-compare box.
-   Four arrows show the energy that comes in, goes out, evaporates water and heats the air. */
+/* First drag-to-compare picture: the same farm planted and fallowed.
+   The two pictures (images/farm-planted.jpg and images/farm-fallowed.jpg) are computer-made 3D scenes.
+   This file draws the moving energy arrows on top of them. */
 {
-  const W = 1200, H = 560, HORIZON = 226, VX = 600, VY = 196;      // rows meet at (VX, VY)
-  const chance = n => { const v = Math.sin(n * 91.7) * 43758.5; return v - Math.floor(v); };
-  // Point on the ground: side = position at the bottom edge, near = 0 (far) to 1 (close)
-  const ground = (side, near) => { const y = HORIZON + (H + 30 - HORIZON) * near; return [VX + (side - VX) * (y - VY) / (H + 30 - VY), y]; };
-  const strip = (a, b, color) => { const p = [ground(a, 0), ground(b, 0), ground(b, 1), ground(a, 1)]; return `<polygon points="${p.map(q => q.map(v => v.toFixed(1)).join()).join(' ')}" fill="${color}"/>`; };
+  /* ---------- NUMBERS YOU CAN CHANGE ----------
+     size: width of the arrow [planted, fallowed]. Only compare an arrow with the same arrow on the other side:
+     the widths show which one is larger, but they are not measured values.
+     x: place [planted, fallowed] in a picture that is 1200 wide and 560 high. from, to: start and end height.
+     bend: how much it leans. sway: how much it moves like warm air or water vapor. */
+  const ARROWS = [
+    { size: [62, 62], color: [255, 204, 51],  light: [255, 244, 190], x: [205, 690],  from: 58,  to: 432, bend: 46,  sway: 5,  label: ['Energy', 'in'],     short: 'In',  kind: 'light' },
+    { size: [66, 13], color: [24, 112, 190],  light: [176, 226, 255], x: [318, 797],  from: 492, to: 196, bend: 26,  sway: 15, label: ['Latent', 'heat'],   short: 'LE',  kind: 'vapor' },
+    { size: [16, 64], color: [214, 52, 22],   light: [255, 186, 120], x: [432, 903],  from: 492, to: 196, bend: 26,  sway: 17, label: ['Sensible', 'heat'], short: 'H',   kind: 'heat' },
+    { size: [34, 52], color: [126, 66, 160],  light: [226, 190, 246], x: [540, 1008], from: 462, to: 82,  bend: -30, sway: 7,  label: ['Energy', 'out'],    short: 'Out', kind: 'light' }
+  ];
+  const HIGH = 560, POINTS = 46, END = 56;     // END: the inside lines go on into the head
+  const box = document.getElementById('planted').parentElement, slider = box.querySelector('input');
+  const sides = ['planted', 'fallow'].map(id => document.getElementById(id).querySelector('canvas'));
+  const mix = (c, a) => `rgba(${c.join()},${a})`, chance = n => { const v = Math.sin(n * 91.7) * 43758.5; return v - Math.floor(v); };
+  let time = 0, scale = 1, left = 0, wide = 1200;
 
-  function plant(x, y, s, color, dark) {
-    return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s.toFixed(3)})"><ellipse cx="6" cy="1" rx="20" ry="4" fill="#0c2a1a" opacity=".3"/><path d="M0 0V-62" stroke="${dark}" stroke-width="5"/><path d="M0-14C-10-34-26-36-32-24C-20-28-10-20 0-8ZM0-26C10-48 26-50 33-37C20-41 9-33 0-19ZM0-42C-8-60-22-64-28-54C-17-56-8-48 0-36ZM0-50C6-68 18-74 24-66C14-66 7-58 0-45Z" fill="${color}"/></g>`;
+  // Middle line of an arrow at u (0 = start, 1 = tip). The start stays on the ground, and the tip moves the most.
+  function line(a, x, u) {
+    const s = u * u * (3 - 2 * u), wave = Math.sin(u * 5.6 - time * 1.7 + x) + .5 * Math.sin(u * 9.5 - time * 2.6 + x * 2);
+    return [x + a.bend * (s - .5) + a.sway * Math.pow(u, .8) * wave, a.from + (a.to - a.from) * u];
   }
-
-  // The four energy arrows. "size" is the width of the arrow in the drawing.
-  // Only compare an arrow with the same arrow on the other side: the widths are not measured values.
-  const ARROWS = {
-    //            planted  fallowed
-    in:       { size: [64, 64], color: '#ffd23f', x: -84, from: 52,  to: 262, long: ['Energy in'],     short: 'In' },
-    out:      { size: [34, 50], color: '#7b3f98', x: 84,  from: 262, to: 52,  long: ['Energy out'],    short: 'Out' },
-    latent:   { size: [66, 14], color: '#1769b5', x: -84, from: 500, to: 300, long: ['Latent heat'],   short: 'LE' },
-    sensible: { size: [18, 64], color: '#d42f12', x: 84,  from: 500, to: 300, long: ['Sensible heat'], short: 'H' }
-  };
-  function arrow(name, fallow) {
-    const a = ARROWS[name], w = a.size[fallow ? 1 : 0], up = a.to < a.from ? -1 : 1;
-    const head = Math.max(26, w * .72), wing = w / 2 + Math.max(9, w * .3), neck = a.to - up * head;
-    const label = a.from < a.to || name === 'out' ? 34 : 534;       // sky arrows: words above. ground arrows: words below
-    return `<path d="M${a.x - w / 2} ${a.from}V${neck}H${a.x - wing}L${a.x} ${a.to}L${a.x + wing} ${neck}H${a.x + w / 2}V${a.from}Z" fill="${a.color}" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>`
-      + `<path class="flow" d="M${a.x} ${a.from - up * -8}V${neck + up * 6}" stroke="#fff" stroke-width="${Math.min(7, w * .3)}" stroke-dasharray="12 16" stroke-linecap="round" opacity=".85"/>`
-      + `<text class="long" x="${a.x}" y="${label}">${a.long}</text><text class="short" x="${a.x}" y="${label + (label > 300 ? 12 : 2)}">${a.short}</text>`;
-  }
-  const energy = (fallow, id) => `<g class="energy" id="${id}-energy">${Object.keys(ARROWS).map(n => arrow(n, fallow)).join('')}</g>`;
-
-  function scene(fallow, id) {
-    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${fallow ? 'Fallowed field: bare, dry soil. The sensible heat arrow is wide and the latent heat arrow is thin. More energy goes back to the sky.' : 'Planted field: green, irrigated crops. The latent heat arrow is wide and the sensible heat arrow is thin.'}" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${fallow ? '#e9a24e' : '#4d9fd6'}"/><stop offset="1" stop-color="${fallow ? '#fbe3ad' : '#d6ecf6'}"/></linearGradient><linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b47a"/><stop offset="1" stop-color="#b17f45"/></linearGradient></defs>`;
-    s += `<rect width="${W}" height="${HORIZON + 6}" fill="url(#${id}s)"/>`;
-    s += `<circle cx="930" cy="84" r="${fallow ? 46 : 36}" fill="${fallow ? '#fff3cf' : '#fffbe6'}"/>`;
-    // Sierra Nevada, then foothills
-    s += `<path d="M0 176L90 140L150 158L240 108L310 146L390 96L470 142L560 104L640 150L730 112L820 152L900 118L1000 158L1090 126L1200 164V232H0Z" fill="${fallow ? '#cf9a72' : '#8fb0cc'}"/>`;
-    s += `<path d="M240 108L272 126L250 130L226 118ZM390 96L424 118L396 122L368 112ZM560 104L590 121L562 124L538 116ZM730 112L760 129L732 131L706 124Z" fill="#fff" opacity="${fallow ? .35 : .85}"/>`;
-    s += `<path d="M0 204C160 180 300 206 470 194S820 186 960 200S1120 196 1200 204V234H0Z" fill="${fallow ? '#b98a57' : '#6f9b7a'}"/>`;
-    s += `<rect y="${HORIZON}" width="${W}" height="${H - HORIZON}" fill="#2c6338"/>`;
-    // rows on the side fields
-    for (let a = -2700; a < 3900; a += 92) s += strip(a, a + 44, '#4c8a45');
-    if (fallow) {
-      // crops close to the fallowed field turn yellow
-      [[110, 210, .5], [10, 110, .28], [990, 1090, .5], [1090, 1190, .28]].forEach(([a, b, o]) => s += `<g opacity="${o}">${strip(a, b, '#d9b13b')}</g>`);
-      s += strip(205, 995, `url(#${id}b)`);
-      for (let a = 225; a < 990; a += 48) s += `<g opacity=".28">${strip(a, a + 9, '#7a4f26')}</g>`;
-      for (let i = 0; i < 74; i++) {                 // clods and cracks
-        const [x, y] = ground(225 + 750 * chance(i), Math.pow(chance(i + 200), .7) * .98), k = (y - VY) / 390;
-        s += `<path d="M${(x - 16 * k).toFixed(1)} ${y.toFixed(1)}l${(12 * k).toFixed(1)} ${(-6 * k).toFixed(1)}l${(17 * k).toFixed(1)} ${(5 * k).toFixed(1)}l${(-9 * k).toFixed(1)} ${(7 * k).toFixed(1)}z" fill="${i % 3 ? '#8f6232' : '#e6c68f'}" opacity=".7"/>`;
-      }
-      s += `<path d="M430 240C470 214 520 226 556 208C600 184 652 206 690 188C742 164 800 178 846 160C900 142 960 152 1010 138C980 170 930 176 896 192C850 214 800 208 762 226C720 244 660 236 610 243Z" fill="#ecd0a0" opacity=".72"/><path d="M520 242C580 222 640 230 690 214C742 198 780 204 826 188C790 218 740 224 700 236C650 248 580 244 520 242Z" fill="#dcb47c" opacity=".6"/>`;   // dust carried away by wind
+  function drawArrow(pen, a, side, visible) {
+    // On a phone the words Planted and Fallowed need the top of the picture, so the sky arrows are shorter.
+    if (wide < 1200) a = { ...a, from: Math.max(a.from, 156), to: a.to < 120 ? 162 : a.to };
+    const w = a.size[side], x = a.x[side], head = Math.min(76, 30 + w * .62), wing = w / 2 + 9 + w * .20;
+    const tipAt = 1, neckAt = 1 - head / Math.abs(a.to - a.from);
+    const middle = [], L = [], R = [];
+    for (let i = 0; i <= POINTS; i++) {
+      const u = neckAt * i / POINTS, [px, py] = line(a, x, u), [qx, qy] = line(a, x, u + .01), d = Math.hypot(qx - px, qy - py);
+      const nx = -(qy - py) / d, ny = (qx - px) / d;
+      const half = w / 2 * (.62 + .38 * u) * (1 + .07 * Math.sin(u * 13 - time * 3 + x)) + 1;      // a little wider toward the tip
+      middle.push([px, py, nx, ny, half]); L.push([px + nx * half, py + ny * half]); R.push([px - nx * half, py - ny * half]);
     }
-    // plants, far rows first
-    [.16, .27, .42, .62, .88].forEach((near, n) => {
-      for (let a = -2700; a < 3900; a += 92) {
-        const [x, y] = ground(a + 22, near);
-        if (x < -50 || x > W + 50) continue;
-        const middle = a + 22 > 205 && a + 22 < 995;
-        if (fallow && middle) continue;
-        const beside = fallow && a + 22 > 5 && a + 22 < 1195;
-        s += plant(x, y, .16 + near * .92, beside ? '#c9b34a' : (n + Math.round(a / 92)) % 2 ? '#7fb95a' : '#6aa94f', beside ? '#8d7a2c' : '#2e6b34');
+    for (let i = POINTS + 1; i <= END; i++) {
+      const k = (i - POINTS) / (END - POINTS), [, , nx, ny, half] = middle[POINTS];
+      middle.push([...line(a, x, neckAt + (1 - neckAt) * k), nx, ny, half * (1 - k * k)]);
+    }
+    const [mx, my, nx, ny] = middle[POINTS], tip = line(a, x, tipAt), back = .16 * head, up = a.to < a.from ? -1 : 1;
+    const barb = s => [mx + nx * wing * s, my + ny * wing * s - up * back];
+    const curve = points => points.forEach((p, i) => { if (i) { const q = points[i - 1]; pen.quadraticCurveTo(q[0], q[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); } });
+    const outline = () => {
+      pen.beginPath(); pen.moveTo(...L[0]); curve(L); pen.lineTo(...L[POINTS]);
+      const b1 = barb(1), b2 = barb(-1);
+      pen.lineTo(...b1); pen.quadraticCurveTo((b1[0] * .42 + tip[0] * .58) + nx * 5, (b1[1] * .42 + tip[1] * .58), ...tip);
+      pen.quadraticCurveTo((b2[0] * .42 + tip[0] * .58) - nx * 5, (b2[1] * .42 + tip[1] * .58), ...b2);
+      const back_ = R.slice().reverse(); pen.lineTo(...back_[0]); curve(back_); pen.closePath();
+    };
+    pen.save(); pen.globalAlpha = visible;
+    // 1. body: clear at the start, strong at the tip, with a soft shadow
+    const body = pen.createLinearGradient(0, a.from, 0, a.to);
+    body.addColorStop(0, mix(a.color, 0)); body.addColorStop(.13, mix(a.color, .42)); body.addColorStop(.5, mix(a.color, .74)); body.addColorStop(1, mix(a.color, .93));
+    pen.shadowColor = 'rgba(10,20,16,.45)'; pen.shadowBlur = 14 * scale; pen.shadowOffsetY = 3 * scale;
+    outline(); pen.fillStyle = body; pen.fill(); pen.shadowColor = 'transparent';
+    // 2. inside: a lighter and a darker edge, and threads that flow toward the tip
+    pen.save(); outline(); pen.clip(); pen.lineCap = 'round';
+    const along = (offset, from = 0, to = END) => { pen.beginPath(); for (let i = from; i <= to; i++) { const [px, py, qx, qy, h] = middle[i]; pen[i === from ? 'moveTo' : 'lineTo'](px + qx * h * offset, py + qy * h * offset); } };
+    const fade = (color, strong) => { const g = pen.createLinearGradient(0, a.from, 0, a.to); g.addColorStop(0, mix(color, 0)); g.addColorStop(.3, mix(color, strong)); g.addColorStop(1, mix(color, strong * .6)); return g; };
+    for (const [k, o] of [[.95, .5], [.78, .36], [.58, .24], [.36, .14]]) { pen.strokeStyle = fade(a.light, o * .6); pen.lineWidth = w * .2; along(up * k); pen.stroke(); }
+    for (const [k, o] of [[1, .34], [.84, .22], [.66, .12]]) { pen.strokeStyle = fade(a.color.map(v => v * .35), o); pen.lineWidth = w * .2; along(-up * k); pen.stroke(); }
+    const threads = Math.max(1, Math.round(w / 9));
+    for (let i = 0; i < threads; i++) {
+      const place = threads === 1 ? 0 : -.78 + 1.56 * i / (threads - 1), speed = .20 + .12 * chance(i + x), long = 9 + 9 * chance(i + 3 + x);
+      for (let j = 0; j < 2; j++) {
+        const start = ((time * speed + chance(i * 7 + j + x) + j * .5) % 1) * (END + long) - long, p = Math.max(0, Math.floor(start)), q = Math.min(END, Math.floor(start + long));
+        if (q - p < 2) continue;
+        pen.strokeStyle = fade(a.light, .85); pen.lineWidth = Math.max(1.6, w * .045); along(place * .9 + .06 * Math.sin(time + i), p, q); pen.stroke();
+      }
+    }
+    pen.restore();
+    // 3. around it: water drops, warm air, or light
+    const many = a.kind === 'light' ? 0 : Math.round(6 + w * .5);
+    for (let i = 0; i < many; i++) {
+      const u = (time * (.10 + .07 * chance(i)) + chance(i + 40)) % 1, [px, py] = line(a, x, u);
+      const sideways = (chance(i + 80) - .5) * (w * 1.5 + 46) * (.5 + u * .8) + 7 * Math.sin(time * 1.5 + i), show = Math.sin(Math.PI * u);
+      if (a.kind === 'vapor') { pen.fillStyle = mix([226, 244, 255], .85 * show); pen.beginPath(); pen.arc(px + sideways, py, 1.6 + 2.4 * chance(i + 9), 0, 7); pen.fill(); }
+      else { const r = 9 + 15 * chance(i + 9), g = pen.createRadialGradient(px + sideways, py, 0, px + sideways, py, r); g.addColorStop(0, mix([255, 130, 60], .30 * show)); g.addColorStop(1, mix([255, 110, 40], 0)); pen.globalCompositeOperation = 'lighter'; pen.fillStyle = g; pen.fillRect(px + sideways - r, py - r, r * 2, r * 2); pen.globalCompositeOperation = 'source-over'; }
+    }
+    // 4. words
+    const small = wide < 1200, font = small ? 44 : 23, falling = a.from < a.to;
+    pen.font = `800 ${font}px Overpass, Arial, sans-serif`; pen.textAlign = 'center'; pen.lineJoin = 'round'; pen.lineWidth = font * .3; pen.strokeStyle = 'rgba(255,255,255,.94)'; pen.fillStyle = '#14241b';
+    const sky = falling || a.short === 'Out', text = small ? [a.short] : a.label, textX = falling ? line(a, x, 0)[0] : sky ? x + a.bend / 2 : x - a.bend / 2;
+    text.forEach((t, i) => { const y = sky ? (small ? 140 : 27 + i * 24) : (small ? 540 : 516 + i * 24); pen.strokeText(t, textX, y); pen.fillText(t, textX, y); });
+    pen.restore();
+  }
+
+  // Thin dust that the wind carries over the bare field.
+  function drawDust(pen) {
+    for (let i = 0; i < 26; i++) {
+      const u = (time * (.022 + .02 * chance(i)) + chance(i + 11)) % 1, y = 312 + 215 * chance(i + 31), near = (y - 226) / 334;
+      const px = 40 + 1200 * u, r = (60 + 120 * chance(i + 5)) * near + 24, show = Math.sin(Math.PI * u) * .20;
+      pen.save(); pen.translate(px, y - 34 * u * near); pen.scale(1, .26);
+      const g = pen.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, `rgba(226,196,150,${show.toFixed(3)})`); g.addColorStop(1, 'rgba(226,196,150,0)');
+      pen.fillStyle = g; pen.fillRect(-r, -r, 2 * r, 2 * r); pen.restore();
+    }
+  }
+
+  function draw() {
+    const handle = left + slider.value / 100 * wide;
+    sides.forEach((canvas, side) => {
+      const pen = canvas.getContext('2d');
+      pen.setTransform(1, 0, 0, 1, 0, 0); pen.clearRect(0, 0, canvas.width, canvas.height); pen.setTransform(scale, 0, 0, scale, -left * scale, 0);
+      if (side) drawDust(pen);
+      for (const a of ARROWS) {                       // an arrow fades out before the handle cuts it
+        const room = side ? a.x[1] - handle : handle - a.x[0], visible = Math.max(0, Math.min(1, (room - a.size[side] / 2 - 8) / 26));
+        if (visible) drawArrow(pen, a, side, visible);
       }
     });
-    s += energy(fallow, id);
-    return s + '</svg>';
   }
-  document.getElementById('planted').innerHTML = scene(false, 'p');
-  document.getElementById('fallow').innerHTML = scene(true, 'f');
+  function fit() {
+    const b = box.getBoundingClientRect(), sharp = Math.min(devicePixelRatio || 1, 2);
+    wide = HIGH * b.width / b.height; left = (1200 - wide) / 2; scale = b.height * sharp / HIGH;
+    for (const c of sides) { c.width = Math.round(b.width * sharp); c.height = Math.round(b.height * sharp); }
+    draw();
+  }
 
-  // Keep each set of arrows in the part of the picture that is visible while the handle moves.
-  const slider = document.getElementById('planted').parentElement.querySelector('input');
-  const p = document.getElementById('p-energy'), f = document.getElementById('f-energy');
-  function follow() {
-    const handle = slider.value / 100 * W, room = 174;
-    const left = Math.min(600, handle - room), right = Math.max(600, handle + room);
-    p.setAttribute('transform', `translate(${left} 0)`);
-    f.setAttribute('transform', `translate(${Math.min(right, 790)} 0)`);
-    p.style.opacity = left < 150 ? 0 : 1;            // not enough room left for the arrows
-    f.style.opacity = handle > 645 ? 0 : 1;           // the arrows would leave the fallowed field
+  let running = false, last = 0;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function step(now) {
+    if (!running) return;
+    requestAnimationFrame(step);
+    if (now - last < 30) return;                      // about 30 pictures a second are enough
+    time += Math.min((now - last) / 1000, .1); last = now; draw();
   }
-  slider.addEventListener('input', follow);
-  follow();
+  new IntersectionObserver(([e]) => {                 // moves only while it is on the screen
+    const start = e.isIntersecting && !still && !running; running = e.isIntersecting && !still;
+    if (start) requestAnimationFrame(step);
+  }).observe(box);
+  slider.addEventListener('input', () => { if (!running) draw(); });
+  new ResizeObserver(fit).observe(box);
+  document.fonts.ready.then(draw);
 }

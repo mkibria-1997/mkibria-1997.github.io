@@ -94,11 +94,8 @@ p{margin:0 0 1em;max-width:66ch}
 .swipe input:focus-visible~.bar::after{outline:4px solid var(--sky)}
 .swipe .tag{position:absolute;top:14px;z-index:2;background:#fff;padding:6px 12px 4px;font-weight:700;font-size:15.5px;pointer-events:none;border-radius:2px}
 .swipe .tag.l{left:14px}.swipe .tag.r{right:14px}
-.energy{transition:opacity .2s}
-.energy text{font:800 25px Overpass,Arial,sans-serif;text-anchor:middle;fill:#14241b;stroke:#fff;stroke-width:6;paint-order:stroke;stroke-linejoin:round}
-.energy .short{display:none}
-.energy .flow{animation:flow 1.1s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-28}}
+.farm img{aspect-ratio:1200/560;object-fit:cover}
+.farm canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .fluxes{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px;font-size:16px;line-height:1.45}
 .fluxes li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:10px}
 .fluxes i{width:16px;height:16px;margin-top:3px;border-radius:2px;box-shadow:0 0 0 1px rgba(20,36,27,.35)}
@@ -262,8 +259,7 @@ footer .note{color:#cfe0d5}
   .moments figure:nth-child(n){grid-column:1/-1;grid-row:auto}
   .fluxes{grid-template-columns:minmax(0,1fr)}
   .swipe .bar::after{width:38px;height:38px;margin:-19px}
-  .energy .long{display:none}
-  .energy .short{display:inline;font-size:44px;stroke-width:10}
+  .farm img{aspect-ratio:900/560}
   .inset{position:static;width:auto;margin-top:14px}
   .sat svg{display:none}
   .depth{grid-template-columns:130px minmax(0,1fr)}
@@ -271,4 +267,4 @@ footer .note{color:#cfe0d5}
   .swipe .tag{font-size:13px;padding:4px 7px 2px;top:8px}
   .swipe .tag.l{left:8px}.swipe .tag.r{right:8px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.energy .flow{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
