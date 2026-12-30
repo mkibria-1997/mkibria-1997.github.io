@@ -9,7 +9,7 @@
 <meta property="og:description" content="PhD candidate at UC Merced. I study how fallowed farmland changes heat, water, and dust in California and beyond.">
 <meta property="og:image" content="https://mkibria-1997.github.io/images/share.jpg">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,12 +37,12 @@
 </section>
 
 <section class="panel" aria-label="Field controls"><div class="wrap">
-  <p class="tip"><strong>Click a green field to leave it fallowed.</strong> Each small square is 30 m wide, the same size as a Landsat pixel. The colors show how much warmer the nearby cropland gets.</p>
-  <fieldset><legend>How bare is the fallowed soil?</legend>
+  <p class="tip"><strong>Click a field to leave it fallowed.</strong> A dashed line marks the fallowed fields. Each small square is 30 m wide, the same size as a Landsat pixel. The colors show how much warmer the nearby cropland gets.</p>
+  <fieldset><legend>What covers the fallowed fields?</legend>
     <div class="choices">
-      <label><input type="radio" name="cover" value="bare" checked><span>Bare</span></label>
-      <label><input type="radio" name="cover" value="sparse"><span>Some plants</span></label>
-      <label><input type="radio" name="cover" value="green"><span>Vegetated</span></label>
+      <label><input type="radio" name="cover" value="bare" checked><span><i class="dot bare"></i>Bare soil</span></label>
+      <label><input type="radio" name="cover" value="sparse"><span><i class="dot sparse"></i>Some plants</span></label>
+      <label><input type="radio" name="cover" value="green"><span><i class="dot veg"></i>Vegetated</span></label>
     </div>
   </fieldset>
   <div class="read" aria-live="polite"><b id="warm">+5.9 °C</b><span id="warm-words">on cropland right beside a fallowed field</span><br><button type="button" id="replant">Plant every field again</button></div>
@@ -153,7 +153,7 @@
   </div>
   <p class="note">© 2026 Minhazul Kibria. This website uses no trackers and collects no personal information.</p>
 </div></footer>
-<script src="js/fields.js?v=3"></script>
+<script src="js/fields.js?v=4"></script>
 <script src="js/scene.js?v=2"></script>
 <script src="js/swipe.js"></script>
 <script src="js/road.js?v=3"></script>

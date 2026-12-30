@@ -11,6 +11,12 @@
     sparse: [4.23, 3.14, 2.22, 1.54, 1.10, 0.82, 0.63, 0.49, 0.40, 0.33, 0.28, 0.23, 0.19, 0.14, 0.10, 0.06, 0.02, 0],
     green:  [1.46, 0.93, 0.50, 0.22, 0.09, 0.03, 0]
   };
+  // How a fallowed field looks. soil: soil colors. plants: how many plant patches. green: colors of the plants.
+  const LOOK = {
+    bare:   { soil: ['#cda56b', '#c69a5e', '#d4b07a'], plants: 0,   green: [],                                           words: 'Bare soil' },
+    sparse: { soil: ['#cfae74', '#c9a569', '#d3b57f'], plants: 85,  green: ['#a9b76a', '#97ab5c', '#b7c07c'],            words: 'Some plants' },
+    green:  { soil: ['#bcd183', '#b4cb7a', '#c3d68d'], plants: 230, green: ['#a5c468', '#cbdc97', '#97b95d', '#d6e2a8'], words: 'Vegetated' }
+  };
   const PIXELS = 13;          // one field is 13 x 13 pixels = 390 m wide
   const GREENS = ['#2f6b3a', '#3d7d3f', '#4d8b45', '#285c39', '#5f9748', '#37723f', '#6fa24e'];
 
@@ -37,15 +43,23 @@
     pen.save();
     pen.beginPath(); pen.rect(x + gap, y + gap, s, s); pen.clip();
     if (fallowed.has(key(r, c))) {
-      pen.fillStyle = ['#cda56b', '#c69a5e', '#d4b07a'][Math.floor(chance(r, c, 9) * 3)]; pen.fillRect(x, y, size, size);
+      const look = LOOK[cover], soft = cover === 'green' ? .16 : .38;
+      pen.fillStyle = look.soil[Math.floor(chance(r, c, 9) * 3)]; pen.fillRect(x, y, size, size);
       for (let i = 0; i < 9; i++) {                  // soft lighter and darker patches of dry soil
         const cx = x + chance(r, c, i) * size, cy = y + chance(c, r, i + 50) * size, rad = size * (.14 + .2 * chance(r, i, c));
         const patch = pen.createRadialGradient(cx, cy, 0, cx, cy, rad), tone = i % 2 ? '142,98,52' : '244,220,176';
-        patch.addColorStop(0, `rgba(${tone},.38)`); patch.addColorStop(1, `rgba(${tone},0)`);
+        patch.addColorStop(0, `rgba(${tone},${soft})`); patch.addColorStop(1, `rgba(${tone},0)`);
         pen.fillStyle = patch; pen.fillRect(x, y, size, size);
       }
-      for (let i = 0; i < size; i += 4) {            // old plow lines
+      if (cover !== 'green') for (let i = 0; i < size; i += 4) {            // old plow lines
         pen.fillStyle = `rgba(110,72,34,${(.05 + .1 * chance(i, r, c)).toFixed(2)})`; pen.fillRect(x, y + i, size, 1.2);
+      }
+      for (let i = 0; i < look.plants; i++) {        // weeds and grass: small uneven groups, not rows like a crop
+        const cx = x + chance(i, r, c + 7) * size, cy = y + chance(c + 3, i, r) * size, w = size * (.012 + .034 * chance(i, c, r + 5));
+        pen.fillStyle = look.green[Math.floor(chance(i, r + 2, c) * look.green.length)];
+        pen.globalAlpha = .85;
+        for (let j = 0; j < 4; j++) { pen.beginPath(); pen.arc(cx + (chance(i, j, r) - .5) * w * 2.6, cy + (chance(j, i, c) - .5) * w * 2.6, w * (.45 + .5 * chance(i, j, 4)), 0, 7); pen.fill(); }
+        pen.globalAlpha = 1;
       }
     } else {
       const kind = chance(r, c, 3);
@@ -99,10 +113,23 @@
     }
   }
 
+  // A dashed line marks every fallowed field, so it is easy to find even when it is green.
+  function markFallowed() {
+    for (const f of fallowed) {
+      const [r, c] = f.split(',').map(Number), inset = Math.max(5, size * .045);
+      pen.lineWidth = 4.5; pen.strokeStyle = 'rgba(20,36,27,.55)'; pen.setLineDash([]);
+      pen.strokeRect(c * size + inset, r * size + inset, size - inset * 2, size - inset * 2);
+      pen.lineWidth = 2.5; pen.strokeStyle = '#fff'; pen.setLineDash([9, 6]);
+      pen.strokeRect(c * size + inset, r * size + inset, size - inset * 2, size - inset * 2);
+      pen.setLineDash([]);
+    }
+  }
+
   function draw() {
     pen.fillStyle = '#d9cfae'; pen.fillRect(0, 0, cols * size, rows * size);     // farm roads
     for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) drawField(r, c);
     drawHeat();
+    markFallowed();
     summary();
   }
 
@@ -146,7 +173,7 @@
     if (e.pointerType === 'touch' || !fallowed.size) return;
     const box = stage.getBoundingClientRect(), p = size / PIXELS;
     const px = Math.floor((e.clientX - box.left) / p), py = Math.floor((e.clientY - box.top) / p);
-    if (isFallowed(px, py)) { number.textContent = 'Fallowed'; words.textContent = 'This field is the source of the heat.'; return; }
+    if (isFallowed(px, py)) { number.textContent = 'Fallowed'; words.textContent = LOOK[cover].words + '. The heat comes from this field.'; return; }
     const t = warmingAt(px, py).toFixed(1);
     number.textContent = t === '0.0' ? 'No extra heat' : '+' + t + ' °C';
     const meters = Math.round(pixelsAway(px, py) * 30 / 10) * 10;

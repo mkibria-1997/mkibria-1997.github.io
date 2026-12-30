@@ -76,6 +76,9 @@ p{margin:0 0 1em;max-width:66ch}
 .choices span{display:flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid #fff;margin-right:-2px;font-weight:700;font-size:15.5px}
 .choices input:checked+span{background:var(--straw);color:var(--ink);border-color:var(--straw)}
 .choices input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.dot{width:18px;height:18px;margin-right:9px;border:2px solid #fff;border-radius:2px;background:#cda56b}
+.dot.sparse{background:radial-gradient(circle at 30% 32%,#8fa653 0 22%,transparent 24%),radial-gradient(circle at 72% 68%,#8fa653 0 22%,transparent 24%),#cfae74}
+.dot.veg{background:#b8cf80}
 .read{font-variant-numeric:tabular-nums}
 .read b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--straw)}
 .panel button{background:none;border:0;color:#fff;font-weight:600;font-size:15px;font-family:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:10px 0}
@@ -246,6 +249,9 @@ footer .note{color:#cfe0d5}
   .path{gap:26px}
   .top nav a{font-size:15px}
   .work li,.pubs li,.reading,.news li{grid-template-columns:minmax(0,1fr)}
+  .panel .choices{flex-wrap:nowrap}
+  .panel .choices span{padding:0 9px;font-size:14.5px;white-space:nowrap}
+  .dot{width:14px;height:14px;margin-right:6px}
   .pick label{width:100%;order:-2}
   .pick select{order:-1;width:100%}
   .cv dl{grid-template-columns:minmax(0,1fr);gap:2px}
