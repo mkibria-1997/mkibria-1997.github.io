@@ -61,6 +61,7 @@ p{margin:0 0 1em;max-width:66ch}
 .intro .who img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:3px}
 .intro .role{margin:8px 0 0;color:var(--soft);line-height:1.4}
 .intro .lead{font-size:clamp(20px,1.75vw,27px);line-height:1.38;font-weight:600;margin:24px 0 0}
+.intro .open{margin:20px 0 0;padding:12px 16px;background:var(--pale-straw);border-radius:3px;line-height:1.45;max-width:34em}
 .intro .buttons{margin-top:22px}
 
 .panel{background:var(--deep);color:#fff;padding:20px var(--gutter)}
