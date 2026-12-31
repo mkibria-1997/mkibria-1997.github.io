@@ -34,6 +34,20 @@
    "added": "2026-12-28"
   },
   {
+   "title": "Pushing the Envelope: Rossby Wave Packets Slow Down and Amplify During the Onset of Most Severe U.S. Heatwaves",
+   "doi": "10.1029/2026gl126384",
+   "author": "Castañeda et al.",
+   "journal": "Geophysical Research Letters",
+   "published": "2026-12",
+   "topics": [
+    "Heat extremes"
+   ],
+   "read": "skim",
+   "found": "In 72 US summer heatwaves from 1950 to 2021, about 60% came after large atmospheric waves that grew stronger and slowed down over about ten days.",
+   "title_only": false,
+   "added": "2026-12-30"
+  },
+  {
    "title": "Optimizing phase-specific anticipatory irrigation timing enhances crop yield under drought by modulating soil moisture memory: A case study of spring maize in Northeast China",
    "doi": "10.1016/j.agrformet.2026.111693",
    "author": "Lu et al.",
@@ -106,6 +120,21 @@
    "added": "2026-12-28"
   },
   {
+   "title": "Heat impacts on learning: evidence from PISA",
+   "doi": "10.1088/1748-9326/aeceb0",
+   "author": "Thazhissery Pavanan et al.",
+   "journal": "Environmental Research Letters",
+   "published": "2026-12-29",
+   "topics": [
+    "Heat extremes",
+    "Exposure & health"
+   ],
+   "read": "abstract",
+   "found": "Students in 51 countries who had 25 or more very hot days in the year before the PISA test scored 14 to 19 points lower than students who had 0 to 4 such days.",
+   "title_only": false,
+   "added": "2026-12-30"
+  },
+  {
    "title": "Satellite-based evapotranspiration over alpine coniferous forests: Unlocking the potential of two-source energy balance modeling in complex landscapes",
    "doi": "10.1016/j.agrformet.2026.111666",
    "author": "Bartkowiak et al.",
@@ -166,20 +195,29 @@
  ],
  "news": [
   {
+   "date": "2026-12-30",
+   "topic": "Storms and floods",
+   "place": "California, USA",
+   "headline": "Atmospheric rivers bring floods and heavy snow to California",
+   "text": "The San Lorenzo River near Big Trees reached major flood stage at 21.76 ft. Forecasts through January 2 call for up to 10 inches of rain or more in the Sierra Nevada and Transverse Ranges, with a high risk of debris flows in southern California.",
+   "source": "Center for Western Weather and Water Extremes",
+   "url": "https://cw3e.ucsd.edu/cw3e-ar-outlook-30-december-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Cities and people",
+   "place": "Gaza",
+   "headline": "Heavy rain floods tents at 16 displacement sites in Gaza",
+   "text": "UN partners said the flooding affected 586 families, more than 3,100 people. Local officials reported winds above 60 km/h.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day"
+  },
+  {
    "date": "2026-12-29",
    "topic": "Storms and floods",
    "place": "Eastern United States",
    "headline": "A deadly winter storm cuts power along the East Coast",
    "text": "At least five people died in New York and Virginia, and more than 570,000 customers lost power. Mountains in Virginia and West Virginia got more than 2 feet of snow.",
-   "source": "ABC News",
-   "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "Storms and floods",
-   "place": "California, United States",
-   "headline": "California prepares for a week of heavy rain and mountain snow",
-   "text": "Forecasters expect the most dangerous flooding around New Year’s Day in Southern California. The Sierra Nevada could get 4 to 6 feet of new snow.",
    "source": "ABC News",
    "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
   },
@@ -191,6 +229,15 @@
    "text": "At full size the campus needs 1 gigawatt of power and more than 221 million gallons of water a year. The water used by the coal plants is not included in that number.",
    "source": "Circle of Blue",
    "url": "https://www.circleofblue.org/newsletter/the-stream-december-29-2026-kazakhstans-massive-data-center-valley-project-deepens-reliance-on-water-intensive-coal-plants/"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Climate record",
+   "place": "World",
+   "headline": "Climate change played a role in 19 of 24 extreme events studied in 2026",
+   "text": "World Weather Attribution studied 24 of this year's extreme weather events in depth. Two gave unclear results and three showed no sign of change.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
   },
   {
    "date": "2026-12-27",
