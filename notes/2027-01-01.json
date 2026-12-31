@@ -135,6 +135,20 @@
    "added": "2026-12-30"
   },
   {
+   "title": "Spatiotemporal distribution of non-photosynthetic vegetation coverage in temperate grasslands of Northern China",
+   "doi": "10.1016/j.aeolia.2026.101131",
+   "author": "Wang et al.",
+   "journal": "Aeolian Research",
+   "published": "2027-03",
+   "topics": [
+    "Mapping & remote sensing"
+   ],
+   "read": "abstract",
+   "found": "How the cover of dry and dead plants changes over space and time in the grasslands of northern China.",
+   "title_only": true,
+   "added": "2026-12-30"
+  },
+  {
    "title": "Satellite-based evapotranspiration over alpine coniferous forests: Unlocking the potential of two-source energy balance modeling in complex landscapes",
    "doi": "10.1016/j.agrformet.2026.111666",
    "author": "Bartkowiak et al.",
@@ -217,7 +231,7 @@
    "topic": "Storms and floods",
    "place": "Eastern United States",
    "headline": "A deadly winter storm cuts power along the East Coast",
-   "text": "At least five people died in New York and Virginia, and more than 570,000 customers lost power. Mountains in Virginia and West Virginia got more than 2 feet of snow.",
+   "text": "At least six people died in Virginia, West Virginia, and New York. More than 350,000 customers were still without power on Tuesday evening, and mountains in Virginia and West Virginia got more than 2 feet of snow.",
    "source": "ABC News",
    "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
   },
