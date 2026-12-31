@@ -179,7 +179,7 @@ figcaption b{color:var(--ink)}
 .cv dd{margin:0}
 .cv dd b{font-weight:800}
 
-/* field notes */
+/* field notes and climate news */
 .numbers{background:var(--deep);color:#fff;padding:clamp(30px,3.6vw,48px) var(--gutter)}
 .numbers h2{font-size:23px}
 .numbers dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px;margin:22px 0 0}
@@ -198,7 +198,7 @@ figcaption b{color:var(--ink)}
 .pick button:disabled{border-color:var(--line);color:var(--soft);cursor:default}
 .brief{margin-top:30px}
 .brief .voice{margin:14px 0 12px}
-.brief .note{margin:0}
+.brief .note{margin:10px 0 0}
 .filter{border:0;margin:26px 0 0;padding:0}
 .filter legend{padding:0;margin-bottom:8px;font-weight:700}
 .filter .choices{row-gap:8px}
@@ -240,14 +240,19 @@ footer .note{color:#cfe0d5}
 }
 @media(max-width:760px){
   body{font-size:16.5px}
-  .top .wrap{flex-wrap:wrap;gap:0 20px;padding-top:8px}
-  .top nav{width:100%;justify-content:space-between}
-  .top nav a{padding:9px 0 8px}
+  /* phone menu: name, CV, and About on the first line, the other four on the second */
+  .top .wrap{flex-wrap:wrap;gap:0 clamp(6px,2.4vw,10px);padding-top:4px}
+  .top nav{display:contents}
+  .top nav a{padding:9px 0 7px;font-size:clamp(11.8px,3.7vw,15px);white-space:nowrap}
+  .top .name{margin-right:auto}
+  .top nav a:nth-last-child(2){margin-right:10px}
+  .top nav a:nth-last-child(-n+2){order:1}
+  .top nav a:nth-last-child(n+3){order:3}
+  .top .wrap::after{content:"";order:2;width:100%}
   html{scroll-padding-top:110px}
   .panel .wrap,.dust,.about,.study,.changes,.cv,.path{grid-template-columns:minmax(0,1fr)}
   .about img{max-width:260px}
   .path{gap:26px}
-  .top nav a{font-size:15px}
   .work li,.pubs li,.reading,.news li{grid-template-columns:minmax(0,1fr)}
   .panel .choices{flex-wrap:nowrap}
   .panel .choices span{padding:0 9px;font-size:14.5px;white-space:nowrap}

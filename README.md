@@ -16,10 +16,10 @@ A plain HTML, CSS, and JavaScript website. Nothing to install and nothing to bui
 | Planted and fallowed drawing | `js/scene.js` |
 | Drag-to-compare sliders | `js/swipe.js` |
 | Dust animation | `js/dust.js` (map) and `js/road.js` (road picture) |
-| Field Notes: papers, news, weekly summary | `notes/`, one file for each week, named by its Friday |
+| Field Notes and Climate News: papers, news, weekly summary | `notes/`, one file for each week, named by its Friday. Papers show on `field-notes.html` and news on `climate-news.html` |
 | Field Notes: reading suggestions and their meaning | the top of `js/notes.js` |
-| Field Notes: the four planet numbers | `notes/planet.py`, which GitHub runs every day (`.github/workflows/numbers.yml`) |
-| Field Notes: free backup when Claude is not running | `notes/backup.py` (settings and keywords are at the top) |
+| Climate News: the four planet numbers | `notes/planet.py`, which GitHub runs every day (`.github/workflows/numbers.yml`) |
+| Field Notes and Climate News: free backup when Claude is not running | `notes/backup.py` (settings and keywords are at the top) |
 | Hours when GitHub runs the free programs | `.github/workflows/numbers.yml` and `.github/workflows/backup.yml` |
 | Energy arrows on the planted and fallowed picture (width, color, movement) | the list at the top of `js/scene.js` |
 | The 3D farm pictures | made with Blender from `tools/farm.py`, then finished with `tools/grade.py` |

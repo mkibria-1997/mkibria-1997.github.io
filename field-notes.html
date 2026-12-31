@@ -4,28 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Field Notes | Md Minhazul Kibria</title>
-<meta name="description" content="New research papers and climate news, collected through the week with a short note on each.">
+<meta name="description" content="New research papers on dust, heat, and farmland, collected through the week with a short note on each.">
 <meta property="og:title" content="Field Notes | Md Minhazul Kibria">
-<meta property="og:description" content="New research papers and climate news, collected through the week with a short note on each.">
+<meta property="og:description" content="New research papers on dust, heat, and farmland, collected through the week with a short note on each.">
 <meta property="og:image" content="https://mkibria-1997.github.io/images/share.jpg">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=11">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="name" href="index.html">Minhazul Kibria</a>
-  <nav aria-label="Main"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="field-notes.html" aria-current="page">Field Notes</a><a href="cv.html">CV</a><a href="index.html#about">About</a></nav>
+  <nav aria-label="Main"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="field-notes.html" aria-current="page">Field Notes</a><a href="climate-news.html">Climate News</a><a href="cv.html">CV</a><a href="index.html#about">About</a></nav>
 </div></header>
 
 <main id="main">
-<section class="pagehead"><div class="wrap"><h1>Field Notes</h1><p>New papers close to my research, and news about climate, weather, air, and oceans. The list grows every day, and each week ends on Friday with a short summary.</p></div></section>
-
-<section class="numbers" id="numbers" hidden><div class="wrap"><h2>The planet in four numbers</h2><dl id="number-list"></dl></div></section>
+<section class="pagehead"><div class="wrap"><h1>Field Notes</h1><p>New papers close to my research. The list grows through the week, and each week ends on Friday with a short summary.</p></div></section>
 
 <section class="band week"><div class="wrap">
   <div class="pick"><label for="week">Choose a week</label><button id="older" type="button" disabled>Older</button><select id="week"></select><button id="newer" type="button" disabled>Newer</button></div>
-  <div class="brief"><h2 id="week-title">This week</h2><p class="voice" id="brief" aria-live="polite">Loading the notes.</p><p class="note" id="totals"></p></div>
+  <div class="brief"><h2 id="week-title">This week</h2><p class="voice" id="brief" aria-live="polite">Loading the notes.</p><p class="note"><span id="totals"></span> <a id="other-page" href="climate-news.html">Read the climate news of this week</a></p></div>
   <noscript><p>This page needs JavaScript. The same notes are in the <a href="https://github.com/mkibria-1997/mkibria-1997.github.io/tree/main/notes" target="_blank" rel="noopener">notes folder on GitHub</a>.</p></noscript>
 </div></section>
 
@@ -36,16 +34,9 @@
   <div id="paper-list"></div>
 </div></section>
 
-<section class="band" id="news"><div class="wrap">
-  <h2>Climate news</h2>
-  <p class="lead">Heat, cold, storms, sea ice, El Niño, air quality, crops, and data centers, from news organizations and science agencies.</p>
-  <fieldset class="filter"><legend>Show</legend><div class="choices" id="news-filter"></div></fieldset>
-  <ul class="news" id="news-list"></ul>
-</div></section>
-
 <section class="band straw" id="how"><div class="wrap study">
-  <div><h2>How these notes are made</h2><p>An AI assistant searches 22 journals and the news for me, writes the short notes, and suggests how to read each paper. The suggestions come from the abstract, or only from the title when there is no abstract. When the assistant is not available, a small program collects titles and headlines with keywords, and those are marked “Collected automatically”.</p></div>
-  <div><h2>What they are not</h2><p>I have not read every paper here, and a suggestion is not a review of its quality. News numbers can change after the day they are reported, so please open the source before you use one.</p></div>
+  <div><h2>How these notes are made</h2><p>An AI assistant searches 22 journals for me, writes the short notes, and suggests how to read each paper. The suggestions come from the abstract, or only from the title when there is no abstract. When the assistant is not available, a small program collects titles with keywords, and those are marked “Collected automatically”.</p></div>
+  <div><h2>What they are not</h2><p>I have not read every paper here, and a suggestion is not a review of its quality. Please open the paper before you use a result from it.</p></div>
 </div></section>
 </main>
 
@@ -61,7 +52,7 @@
   </div>
   <p class="note">© 2026 Minhazul Kibria. This website uses no trackers and collects no personal information.</p>
 </div></footer>
-<script src="js/notes.js?v=2"></script>
+<script src="js/notes.js?v=3"></script>
 <script src="js/visits.js"></script>
 </body>
 </html>

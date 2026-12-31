@@ -1,4 +1,5 @@
-/* Field Notes page. Reads the weekly files in notes/ and shows one week at a time.
+/* Field Notes page (papers) and Climate News page (news and the planet numbers).
+   Both read the weekly files in notes/ and show one week at a time.
    To change a reading suggestion or its meaning, edit READ below.
    To change the text of a paper or a news item, edit the week's file, for example notes/2026-12-25.json. */
 {
@@ -32,8 +33,9 @@
     return new Date(y, (m || 1) - 1, d || 1).toLocaleDateString('en-GB',
       options || (d ? { day: 'numeric', month: 'long', year: 'numeric' } : m ? { month: 'long', year: 'numeric' } : { year: 'numeric' }));
   };
-  const count = (n, one) => `${n} ${one}${n === 1 || one === 'news' ? '' : 's'}`;
+  const count = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
+  const newsPage = Boolean($('news-list'));               // otherwise it is the Field Notes page
   let weeks = [], week = null;
 
   function choices(box, name, options, draw) {
@@ -96,22 +98,27 @@
     $('week').value = id;
     $('older').disabled = weeks.indexOf(id) === weeks.length - 1;
     $('newer').disabled = weeks.indexOf(id) === 0;
+    $('other-page').hash = id;                            // the link to the other page opens the same week
+    if (newsPage) {
+      $('week-title').textContent = week.closed ? 'News of the week' : 'This week so far';
+      $('totals').textContent = `${count(week.news.length, 'news item')}.`;
+      choices($('news-filter'), 'topic', [['all', 'All'], ...[...new Set(week.news.map(n => n.topic))].sort().map(t => [t, t])], drawNews);
+      drawNews('all');
+      return;
+    }
     $('week-title').textContent = week.closed ? 'The week in brief' : 'This week so far';
-    $('brief').textContent = week.brief || 'This week is still open. New papers and news are added every day, and the summary comes on Friday.';
-    $('totals').textContent = `${count(week.papers.length, 'paper')} and ${count(week.news.length, 'news item')}`;
-    const used = READ.filter(([key]) => week.papers.some(p => p.read === key));
-    choices($('paper-filter'), 'read', [['all', 'All'], ...used], drawPapers);
-    choices($('news-filter'), 'topic', [['all', 'All'], ...[...new Set(week.news.map(n => n.topic))].sort().map(t => [t, t])], drawNews);
+    $('brief').textContent = week.brief || 'This week is still open. New papers are added through the week, and the summary comes on Friday.';
+    $('totals').textContent = `${count(week.papers.length, 'paper')}.`;
+    choices($('paper-filter'), 'read', [['all', 'All'], ...READ.filter(([key]) => week.papers.some(p => p.read === key))], drawPapers);
     drawPapers('all');
-    drawNews('all');
   }
 
-  const failed = () => { $('brief').textContent = 'The notes could not be loaded. Please reload the page.'; };
+  const failed = () => { $(newsPage ? 'totals' : 'brief').textContent = 'The notes could not be loaded. Please reload the page.'; };
   const go = id => { history.replaceState(null, '', `#${id}`); open(id).catch(failed); };
   const fromAddress = () => (weeks.includes(location.hash.slice(1)) ? location.hash.slice(1) : null);
 
-  // The strip at the top. notes/planet.py writes notes/numbers.json every day.
-  fetch('notes/numbers.json', { cache: 'no-cache' }).then(r => r.json()).then(numbers => {
+  // The strip at the top of Climate News. notes/planet.py writes notes/numbers.json every day.
+  if (newsPage) fetch('notes/numbers.json', { cache: 'no-cache' }).then(r => r.json()).then(numbers => {
     $('number-list').replaceChildren(...numbers.map(n => {
       const box = make('div'), value = make('dd', '', 'value'), from = make('dd', '', 'from');
       value.append(make('b', n.value), ` ${n.unit}`);
