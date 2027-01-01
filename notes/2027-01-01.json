@@ -209,13 +209,40 @@
  ],
  "news": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "topic": "Storms and floods",
    "place": "California, USA",
-   "headline": "Atmospheric rivers bring floods and heavy snow to California",
-   "text": "The San Lorenzo River near Big Trees reached major flood stage at 21.76 ft. Forecasts through January 2 call for up to 10 inches of rain or more in the Sierra Nevada and Transverse Ranges, with a high risk of debris flows in southern California.",
-   "source": "Center for Western Weather and Water Extremes",
-   "url": "https://cw3e.ucsd.edu/cw3e-ar-outlook-30-december-2026/"
+   "headline": "Storms flood parts of California and force evacuations",
+   "text": "San Francisco airport had about 1.5 inches of rain in one hour, its wettest hour since records began in 1945. Parts of Los Angeles County could get more than a foot of rain by Saturday.",
+   "source": "Associated Press, via PBS News",
+   "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "El Niño and La Niña",
+   "place": "South America",
+   "headline": "The Paraguay River is at its highest level on record in Asunción",
+   "text": "More than 54,400 people have been evacuated or displaced. The current El Niño is on track to be the strongest since records began in 1950, and Colombia's reservoirs are at their lowest since 1982.",
+   "source": "Bloomberg, via Claims Journal",
+   "url": "https://www.claimsjournal.com/news/national/2026/12/31/342110.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Heat and cold",
+   "place": "Jujuy and Salta, Argentina",
+   "headline": "At least 37 deaths are linked to a heat wave in northwest Argentina",
+   "text": "Health officials counted 34 deaths in Jujuy and three in Salta. Jujuy usually has six to ten deaths in the same period, and many of the people who died had other health problems.",
+   "source": "AFP, via Arab News",
+   "url": "https://www.arabnews.com/world/37-extreme-heat-related-deaths-recorded-in-northwest-argentina-over-christmas-3018349"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Air quality and dust",
+   "place": "Bangkok, Thailand",
+   "headline": "Fine particles pass the safety limit in 24 Thai provinces",
+   "text": "PM2.5 reached 116.1 µg/m³ in the Bangkok area on Thursday morning. Thailand's 24-hour limit is 37.5 µg/m³. Calm air is holding the pollution near the ground, and levels may rise until January 3.",
+   "source": "Khaosod English",
+   "url": "https://www.khaosodenglish.com/news/bangkok/2026/12/31/bangkok-and-surrounding-provinces-face-worsening-pm2-5-pollution-until-3-january/"
   },
   {
    "date": "2026-12-30",
