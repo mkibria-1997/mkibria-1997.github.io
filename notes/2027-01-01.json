@@ -1,7 +1,7 @@
 {
  "week_ending": "2027-01-01",
- "closed": false,
- "brief": "",
+ "closed": true,
+ "brief": "Start with the paper on soil moisture and extreme heat over Indochina, because it shows that which one leads depends on the timescale. Heat was the most common topic this week, from large US heatwaves to air pollution and school test scores. In the news, a heat wave was linked to at least 37 deaths in northwest Argentina, and storms brought floods and tornadoes to California.",
  "papers": [
   {
    "title": "The Role of Timescale Dependencies in Soil Moisture–Temperature Interactions in Shaping Extreme Heat",
@@ -209,13 +209,31 @@
  ],
  "news": [
   {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "topic": "Storms and floods",
    "place": "California, USA",
-   "headline": "Storms flood parts of California and force evacuations",
-   "text": "San Francisco airport had about 1.5 inches of rain in one hour, its wettest hour since records began in 1945. Parts of Los Angeles County could get more than a foot of rain by Saturday.",
-   "source": "Associated Press, via PBS News",
-   "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+   "headline": "New Year's storm brings floods, tornadoes, and deep snow to California",
+   "text": "Los Angeles ordered people to leave at least 227 properties near burn scars, and two weak tornadoes hit Altadena and Oxnard. More than 64,000 homes and businesses in the state had no power on Friday morning.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Data centers",
+   "place": "New Mexico, USA",
+   "headline": "New Mexico pauses new large data centers",
+   "text": "The pause covers data centers that need more than 20 megawatts of power, and it lasts until the state passes a law with standards for them. Projects that already have permits can go on.",
+   "source": "Office of the Governor of New Mexico",
+   "url": "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Air quality and dust",
+   "place": "Metro Manila, Philippines",
+   "headline": "Air pollution reaches emergency levels in Metro Manila on New Year's morning",
+   "text": "Nine stations in the country were at the emergency level after the New Year celebrations. Seven of them were in Metro Manila, all for PM2.5.",
+   "source": "The Philippine Star",
+   "url": "https://www.philstar.com/headlines/2027/01/01/2580356/9-areas-nationwide-record-emergency-level-air-pollution-after-new-year-revelry"
   },
   {
    "date": "2026-12-31",
